@@ -1,36 +1,148 @@
 {
-  "generated_at": "2026-11-30T03:02:42.600640Z",
-  "top_story": "As displaced families in Gaza line tents with sandbags to blunt recurring Israeli gunfire, the conflict\u2019s human toll remains rooted in daily exposure rather than any meaningful stabilization. That pressure is mirrored in the occupied West Bank, where Israeli military figures released on 28 November show a 78 percent rise in Jewish nationalist attacks over 2024, reinforcing a climate in which settlers operate with growing confidence and Palestinians face widening insecurity. Against that backdrop, Washington\u2019s proposed nuclear deal with Saudi Arabia entered a Senate fight on 29 November ahead of Mohammed bin Salman\u2019s visit, exposing splits over how to balance Riyadh, Israel, and Iran. The regional picture is one of parallel hardening: Palestinian civilians face deepening vulnerability on the ground as US regional diplomacy grows more contested at the top.",
+  "generated_at": "2026-11-30T23:01:19.062869Z",
+  "top_story": "In Gaza, a baseline of mass displacement has hardened into intimate survival tactics, with families lining tents with sandbags to blunt Israeli fire and, days later, parents trading expired insulin pens to keep diabetic children alive amid severe medical scarcity. The sequence points to a crisis that is not only ongoing but deepening, as exposure to gunfire and the collapse of basic treatment now shape daily civilian decision-making. In Lebanon, the detention in Beirut of Bassam al-Hassan, a former Assad adviser wanted over the 2013 Ghouta chemical attacks, reopens a long shadow of Syrian wartime accountability on Lebanese soil. The broader picture is a region where unresolved wars continue to migrate across borders, pressing most heavily on civilians while states confront delayed and politically fraught reckonings.",
   "top_developments": [
     {
       "source": "Al Monitor",
-      "title": "Trump\u2019s Saudi nuclear deal faces Senate challenge ahead of MBS visit",
-      "summary": "From Washington, the looming Senate showdown over the US-Saudi nuclear deal and Mohammed bin Salman\u2019s expected visit; from Tel Aviv, the widening gap between US and Israeli assessments of the Iranian threat; from Tehran, concerns over...",
-      "link": "https://www.al-monitor.com/originals/2026/11/trumps-saudi-nuclear-deal-faces-senate-challenge-ahead-mbs-visit",
-      "published_at": "2026-11-29T16:52:39Z",
-      "ai_summary": "The article says the Trump administration\u2019s proposed US-Saudi nuclear deal is heading into a Senate challenge before Mohammed bin Salman\u2019s visit, while also highlighting diverging US and Israeli views of the Iranian threat and related concerns in Tehran.",
+      "title": "Gaza authorities say Israeli strikes kill three including girl",
+      "summary": "Israeli fire on Monday killed a woman, a little girl and a teenager in war-ravaged Gaza, Palestinian officials said, a day after Israel took a step towards letting an international force into the territory. A woman and her three-year-old...",
+      "link": "https://www.al-monitor.com/originals/2026/11/gaza-authorities-say-israeli-strikes-kill-three-including-girl",
+      "published_at": "2026-11-30T18:30:30Z",
+      "ai_summary": "Israeli strikes in Gaza killed a woman, a three-year-old girl, and a teenager, according to Palestinian officials, as tensions continued despite recent moves toward allowing an international force into the territory.",
       "importance": 85,
-      "why": "It involves major US foreign policy, nuclear cooperation, Saudi-U.S. relations, and regional security dynamics with Israel and Iran, making it highly relevant geopolitically."
+      "why": "The report concerns fresh civilian fatalities in an active conflict and reflects ongoing hostilities in Gaza, making it highly newsworthy and relevant for conflict monitoring."
     },
     {
       "source": "Middle East Eye",
-      "title": "Israeli army figures reveal sharp rise in Jewish attacks across occupied West Bank",
-      "summary": "Military data shows a 78 percent rise in 'Jewish nationalist crimes' compared with 2024, as rights group says settlers enjoy impunity for attacks",
-      "link": "https://www.middleeasteye.net/news/israeli-army-figures-reveal-sharp-rise-jewish-terrorism-across-occupied-west-bank",
-      "published_at": "2026-11-28T13:29:00Z",
-      "ai_summary": "Israeli military data indicates a 78% increase in Jewish nationalist attacks in the occupied West Bank compared with 2024, while a rights group says settlers continue to act with impunity.",
-      "importance": 89,
-      "why": "This is a significant conflict-related development with implications for civilian safety, occupation policy, and regional tensions. The reported sharp increase and claims of impunity make it newsworthy and potentially consequential."
+      "title": "\u2018We traded expired insulin pens\u2019: Gaza parents take desperate steps to save diabetic children",
+      "summary": "Expired insulin can cause sharp spikes in blood sugar levels, risking diabetic ketoacidosis in children and hyperglycemia in adults",
+      "link": "https://www.middleeasteye.net/news/we-traded-expired-insulin-pens-parents-gaza-desperate-steps-save-diabetic-children",
+      "published_at": "2026-11-30T12:50:00Z",
+      "ai_summary": "Gaza parents are reportedly trading expired insulin pens out of desperation to keep diabetic children alive amid severe shortages.",
+      "importance": 95,
+      "why": "The issue is highly urgent because it involves life-saving medication shortages, children at immediate medical risk, and potential severe complications like diabetic ketoacidosis and hyperglycemia."
     },
     {
       "source": "Al Jazeera",
-      "title": "Israeli settlers assault Spanish journalist as troops stand by",
-      "summary": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by",
-      "published_at": "2026-11-29T00:00:00Z",
-      "ai_summary": "A Spanish journalist was assaulted by an Israeli settler in Jericho while Israeli soldiers stood nearby and did not intervene, according to a Telecinco video.",
-      "importance": 75,
-      "why": "It involves an attack on a journalist and the conduct of soldiers present, making it relevant for press freedom, civilian safety, and the broader Israeli-Palestinian situation."
+      "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+      "summary": "Bassam al-Hassan faces a French arrest warrant for war crimes charges over his alleged role in 2013 attacks.",
+      "link": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks",
+      "published_at": "2026-11-30T00:00:00Z",
+      "ai_summary": "Lebanon has detained Syrian general Bassam al-Hassan, who is wanted by France over alleged war crimes tied to the 2013 Ghouta chemical attacks.",
+      "importance": 89,
+      "why": "The detention of a high-ranking Syrian military figure under a French arrest warrant is a significant development in international justice and accountability for the 2013 chemical attack case."
+    },
+    {
+      "source": "Haaretz",
+      "title": "Nvidia Partners Plan Massive AI Infrastructure Buildout in Israel",
+      "summary": "https://www.haaretz.com/israel-news/tech-news/2026-11-30/ty-article/.premium/nvidia-partners-to-deploy-200-000-gpus-in-israel-by-2030-in-massive-expansion/000001a2-2da2-d4e3-a3a6-ffabb9530000",
+      "link": "https://www.haaretz.com/israel-news/tech-news/2026-11-30/ty-article/.premium/nvidia-partners-to-deploy-200-000-gpus-in-israel-by-2030-in-massive-expansion/000001a2-2da2-d4e3-a3a6-ffabb9530000",
+      "published_at": "2026-11-30T00:00:00Z",
+      "ai_summary": "Nvidia and its partners reportedly plan a major AI infrastructure expansion in Israel, including deploying up to 200,000 GPUs by 2030.",
+      "importance": 88,
+      "why": "This is highly significant because it signals a large-scale strategic investment in AI compute capacity, with implications for Israel\u2019s tech sector, Nvidia\u2019s regional footprint, and the global AI infrastructure race."
+    },
+    {
+      "source": "Al Monitor",
+      "title": "Board of Peace briefs Trump as Israel yields on international troops in Gaza",
+      "summary": "The White House meeting came a day after Israel agreed to an \u201cinitial pilot\u201d of international troops in Gaza.",
+      "link": "https://www.al-monitor.com/originals/2026/11/board-peace-briefs-trump-israel-yields-international-troops-gaza",
+      "published_at": "2026-11-30T20:03:42Z",
+      "ai_summary": "The White House met to brief Trump after Israel agreed to an initial pilot deployment of international troops in Gaza.",
+      "importance": 85,
+      "why": "This is a notable diplomatic and security development involving the White House, Israel, and a potential international role in Gaza, which could affect ceasefire, stabilization, and broader regional politics."
+    },
+    {
+      "source": "Middle East Eye",
+      "title": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact",
+      "summary": "Islamabad says its forces will operate inside Saudi territory as Riyadh faces attacks, and Saudi Arabia, Turkey and Pakistan move to implement their collective defence agreement",
+      "link": "https://www.middleeasteye.net/news/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
+      "published_at": "2026-11-29T14:02:00Z",
+      "ai_summary": "Pakistan says it is sending troops to Saudi Arabia to operate inside the kingdom amid Houthi attacks, as Saudi Arabia, Turkey and Pakistan begin implementing a collective defence agreement.",
+      "importance": 85,
+      "why": "This involves deployment of troops across borders and activation of a collective defence pact among major regional military powers, which could affect Middle East security, regional alliances, and escalation dynamics."
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Israel clears \u2018stabilisation\u2019 force to enter Gaza: What happens next?",
+      "summary": "Israel insists new force has mandate to disarm Hamas, but experts point to Israel\u2019s continued violations of \u2018ceasefire\u2019.",
+      "link": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next",
+      "published_at": "2026-11-30T00:00:00Z",
+      "ai_summary": "Israel has approved a new 'stabilisation' force to enter Gaza, with Israel saying its mandate includes disarming Hamas, while experts argue Israel continues to violate the ceasefire.",
+      "importance": 83,
+      "why": "The headline concerns a major development in the Gaza conflict and ceasefire implementation, with direct implications for security, diplomacy, and humanitarian conditions in the region."
+    },
+    {
+      "source": "Haaretz",
+      "title": "German Reporters Detail Israeli Settler Attack, Say Aim Was to Deter West Bank Coverage",
+      "summary": "https://www.haaretz.com/israel-news/israel-security/2026-11-30/ty-article/.premium/german-reporters-detail-israeli-settler-attack-say-aim-was-to-deter-coverage/000001a2-2c6e-df92-a1ff-7def4cf30000",
+      "link": "https://www.haaretz.com/israel-news/israel-security/2026-11-30/ty-article/.premium/german-reporters-detail-israeli-settler-attack-say-aim-was-to-deter-coverage/000001a2-2c6e-df92-a1ff-7def4cf30000",
+      "published_at": "2026-11-30T00:00:00Z",
+      "ai_summary": "German journalists reported being attacked by Israeli settlers in the West Bank, saying the assault appeared intended to intimidate media coverage of settlement activity there.",
+      "importance": 78,
+      "why": "The incident involves attacks on journalists and alleged efforts to deter press coverage in a highly sensitive conflict zone, raising concerns about press freedom, settler violence, and the broader Israel-Palestine conflict."
+    },
+    {
+      "source": "Al Monitor",
+      "title": "French mother of five gets 16 years for role as IS propagandist",
+      "summary": "A French mother of five who became a propagandist for the Islamic State group in Syria was on Monday sentenced by a Paris court to 16 years in prison. Emilie K\u00f6nig, 41, is on the UN and US blacklists of dangerous militants, accused of...",
+      "link": "https://www.al-monitor.com/originals/2026/11/french-mother-five-gets-16-years-role-propagandist",
+      "published_at": "2026-11-30T19:31:04Z",
+      "ai_summary": "A French court sentenced Emilie K\u00f6nig, a mother of five who became an Islamic State propagandist in Syria, to 16 years in prison.",
+      "importance": 81,
+      "why": "This is a significant terrorism-related legal case involving a high-profile extremist propagandist with international sanctions status, and it highlights France\u2019s handling of returning or associated IS militants."
+    },
+    {
+      "source": "Middle East Eye",
+      "title": "Israel approves pilot deployment of US-backed forces into Gaza to 'disarm Hamas'",
+      "summary": "In response, Hamas has said that ISF deployment should not detract from Israel's commitments under 2025 ceasefire agreement",
+      "link": "https://www.middleeasteye.net/news/israel-approves-pilot-deployment-us-backed-forces-gaza-disarm-hamas",
+      "published_at": "2026-11-30T13:31:00Z",
+      "ai_summary": "Israel approved a pilot deployment of US-backed International Stabilization Forces into Gaza as part of efforts to disarm Hamas, while Hamas says the deployment should not distract from Israel\u2019s ceasefire commitments.",
+      "importance": 81,
+      "why": "This is a significant development in the Gaza conflict because it involves a new armed/security deployment tied to disarming Hamas and the terms of the 2025 ceasefire, with potential implications for regional stability and ceasefire enforcement."
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "French court finds MEP Rima Hassan guilty of glorifying \u2018terrorism\u2019",
+      "summary": "Paris court hands down six-month suspended prison sentence over social media post on 1972 airport attack in Israel.",
+      "link": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism",
+      "published_at": "2026-11-30T00:00:00Z",
+      "ai_summary": "A Paris court found MEP Rima Hassan guilty of glorifying terrorism over a social media post about the 1972 airport attack in Israel and gave her a six-month suspended prison sentence.",
+      "importance": 79,
+      "why": "The ruling involves a sitting Member of the European Parliament, a terrorism-related conviction, and a politically sensitive case tied to the Israel-Palestine conflict, which makes it legally and politically significant."
+    }
+  ],
+  "regional_analysis": [
+    {
+      "source": "Al Jazeera",
+      "title": "Security shake-up in Iran hints at consolidation of power by supreme leader",
+      "summary": "New positions are created within the security council, while the Ministry of Intelligence is heading for an overhaul.",
+      "link": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader",
+      "published_at": "2026-11-30T00:00:00Z",
+      "ai_summary": "Iran is reorganizing key security institutions, including creating new positions in the security council and overhauling the Ministry of Intelligence, suggesting a consolidation of power by the supreme leader.",
+      "importance": 79,
+      "why": "The story involves changes to Iran\u2019s security architecture and power structure, which can affect internal control, succession dynamics, and regional/security policy. It is significant but not necessarily a major immediate crisis."
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
+      "summary": "Israel, with US support, pushes to end UNIFIL\u2019s mandate, but officials worry about vacuum in southern Lebanon.",
+      "link": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon",
+      "published_at": "2026-11-30T00:00:00Z",
+      "ai_summary": "Israel and the US are pushing to end UNIFIL\u2019s mandate in Lebanon, raising concerns that it could create a security vacuum in the south.",
+      "importance": 79,
+      "why": "This concerns regional security and the future of peacekeeping in Lebanon, with possible implications for stability along the Israel-Lebanon border and broader international involvement."
+    },
+    {
+      "source": "Al Monitor",
+      "title": "US immigration judge rules pro-Palestinian scholar at Georgetown can be deported",
+      "summary": "By Nate RaymondNov 30 (Reuters) - A scholar at Georgetown University in Washington who publicly opposed Israel's war in Gaza has lost his bid in immigration court to head off deportation by US President Donald Trump's...",
+      "link": "https://www.al-monitor.com/originals/2026/11/us-immigration-judge-rules-pro-palestinian-scholar-georgetown-can-be-deported",
+      "published_at": "2026-11-30T19:46:33Z",
+      "ai_summary": "A US immigration judge ruled that a Georgetown University scholar who publicly opposed Israel\u2019s war in Gaza can be deported, after he lost his bid to block removal proceedings.",
+      "importance": 77,
+      "why": "It involves a high-profile immigration ruling tied to free speech, political expression, and US policy toward pro-Palestinian advocacy, making it legally and politically significant."
     },
     {
       "source": "Haaretz",
@@ -38,101 +150,19 @@
       "summary": "https://www.haaretz.com/israel-news/israel-politics/2026-11-29/ty-article/.premium/retribution-looms-netanyahu-offers-to-share-power/000001a2-26aa-d4e3-a3a6-f7ab9c510000",
       "link": "https://www.haaretz.com/israel-news/israel-politics/2026-11-29/ty-article/.premium/retribution-looms-netanyahu-offers-to-share-power/000001a2-26aa-d4e3-a3a6-f7ab9c510000",
       "published_at": "2026-11-29T00:00:00Z",
-      "ai_summary": "The article reports that Benjamin Netanyahu is proposing to share power as a way to manage growing political threats and possible retaliation from rivals or internal opponents.",
+      "ai_summary": "The article reports on Benjamin Netanyahu offering to share power as political and legal pressures mount against him, with concerns about retribution and his future role in Israeli politics.",
       "importance": 72,
-      "why": "It concerns Israeli leadership, potential coalition or succession maneuvering, and could affect domestic politics and broader regional policy."
-    },
-    {
-      "source": "Al Monitor",
-      "title": "Israel approves limited International Stabilization Force mission to enter Gaza",
-      "summary": "(Fixes syntax)Nov 29 (Reuters) - Israel's caretaker government on Sunday approved the initial deployment of a multinational force to Gaza, but under a narrower mandate than the one set out in a United Nations Security Council resolution a...",
-      "link": "https://www.al-monitor.com/originals/2026/11/israel-approves-limited-international-stabilization-force-mission-enter-gaza",
-      "published_at": "2026-11-30T02:46:28Z",
-      "ai_summary": "Israel approved the initial deployment of a multinational stabilization force to Gaza, but with a narrower mandate than the UN Security Council resolution had envisioned.",
-      "importance": 81,
-      "why": "This is a significant development in Gaza governance and post-conflict security arrangements, involving Israel, the UN framework, and an international force."
-    },
-    {
-      "source": "Middle East Eye",
-      "title": "Turkish and Israeli fans face off at Georgia airport after Europa League violence",
-      "summary": "Supporters were stranded in Batumi two days after clashes erupted during their Europa League match, where Turkish fans displayed Palestinian flags",
-      "link": "https://www.middleeasteye.net/news/turkish-and-israeli-fans-face-georgia-airport-after-europa-league-violence",
-      "published_at": "2026-11-28T15:41:00Z",
-      "ai_summary": "Turkish and Israeli fans were stranded at Batumi airport two days after clashes broke out during their Europa League match, which involved Turkish supporters displaying Palestinian flags.",
-      "importance": 82,
-      "why": "This is a notable sports-related international incident involving fan violence, political symbolism, and travel disruption affecting Turkish and Israeli supporters."
+      "why": "This is politically significant because it concerns Israel\u2019s sitting/central leader, coalition power dynamics, and possible consequences for governance amid legal/personal pressure. It likely affects domestic politics and policy direction, but it is less globally important than major conflict or war developments."
     },
     {
       "source": "Al Jazeera",
-      "title": "\u2018Patently false\u2019: SpaceX denies claims that Iran used Starlink to attack US",
-      "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us",
-      "published_at": "2026-11-29T00:00:00Z",
-      "ai_summary": "SpaceX denied a Washington Post report alleging Iran used Starlink in an attack on the U.S., calling the claims false and demanding a retraction.",
-      "importance": 63,
-      "why": "The story involves a major national security allegation, a high-profile company, and a public denial demanding retraction, which could have legal and geopolitical implications."
-    },
-    {
-      "source": "Haaretz",
-      "title": "Eisenkot Ends Talks With Netanyahu, Says He Can Join Once a Government Is Formed",
-      "summary": "https://www.haaretz.com/israel-news/israel-politics/2026-11-29/ty-article/.premium/eisenkot-ends-talks-with-netanyahu-says-he-can-join-once-a-government-is-formed/000001a2-273a-d62c-adb7-2f7f942c0000",
-      "link": "https://www.haaretz.com/israel-news/israel-politics/2026-11-29/ty-article/.premium/eisenkot-ends-talks-with-netanyahu-says-he-can-join-once-a-government-is-formed/000001a2-273a-d62c-adb7-2f7f942c0000",
-      "published_at": "2026-11-29T00:00:00Z",
-      "ai_summary": "Eisenkot says he has ended talks with Netanyahu and could join only after a government is formed.",
-      "importance": 71,
-      "why": "This is politically relevant in Israel because it affects coalition negotiations and the potential composition of the next government, but it is not itself a policy announcement or a finalized deal."
-    },
-    {
-      "source": "Al Monitor",
-      "title": "OPEC+ fails to make progress on key 2027 decisions as\u00a0rifts emerge",
-      "summary": "By Olesya Astakhova, Ahmad Ghaddar and Alex LawlerLONDON, Nov 29 (Reuters) - OPEC+ failed to agree on key issues at Sunday's meeting after Iraq held up an oil production capacity assessment, leaving little clarityon the group's 2027 output...",
-      "link": "https://www.al-monitor.com/originals/2026/11/opec-fails-make-progress-key-2027-decisions-rifts-emerge",
-      "published_at": "2026-11-29T15:46:30Z",
-      "ai_summary": "OPEC+ did not make progress on key 2027 policy decisions at Sunday\u2019s meeting, with Iraq delaying an oil production capacity assessment and exposing growing internal rifts.",
-      "importance": 81,
-      "why": "This affects global oil supply expectations and market pricing, since OPEC+ decisions on production capacity and output levels influence crude markets worldwide. The mention of internal disagreements also suggests possible instability in future policy coordination."
-    },
-    {
-      "source": "Middle East Eye",
-      "title": "Joint letter urges Macron to veto Lana Nusseibeh\u2019s bid to lead UN",
-      "summary": "Former HRW chief Kenneth Roth joined the signatories, citing Nusseibeh\u2019s repeated rejection of UN findings on UAE support for Sudan\u2019s 'genocidal' RSF",
-      "link": "https://www.middleeasteye.net/news/joint-letter-urges-macron-veto-un-bid-uaes-nusseibeh",
-      "published_at": "2026-11-28T23:27:00Z",
-      "ai_summary": "A joint letter urges French President Emmanuel Macron to block Lana Nusseibeh\u2019s bid to lead the UN, with former Human Rights Watch chief Kenneth Roth among the signatories criticizing her dismissal of UN findings on UAE support for Sudan\u2019s RSF.",
-      "importance": 71,
-      "why": "This is a politically significant diplomatic and human rights-related development involving a UN leadership bid, a major state actor (France), and allegations tied to Sudan\u2019s conflict. It may affect international perceptions of the UAE and UN appointment politics, but it is not an immediate global crisis."
-    }
-  ],
-  "regional_analysis": [
-    {
-      "source": "Al Monitor",
-      "title": "Iran's supreme leader orders intelligence ministry overhaul",
-      "summary": "DUBAI, Nov 29 (Reuters) - Iran's Supreme Leader Ayatollah Mojtaba Khamenei has ordered a shake-up of the country's intelligence system, said parliamentary speaker MohammadBaqer Qalibaf, after incidents in recent years exposed major gaps in...",
-      "link": "https://www.al-monitor.com/originals/2026/11/irans-supreme-leader-orders-intelligence-ministry-overhaul",
-      "published_at": "2026-11-29T12:46:28Z",
-      "ai_summary": "Iran's supreme leader has ordered a major overhaul of the country's intelligence ministry after recent incidents exposed serious security gaps.",
-      "importance": 80,
-      "why": "This is politically significant because it involves Iran's top leadership responding to exposed intelligence failures, which could affect internal security, power dynamics, and regional security policy."
-    },
-    {
-      "source": "Al Monitor",
-      "title": "Iran presses for border security as Iraqi security official visits Tehran",
-      "summary": "DUBAI, Nov 29 (Reuters) - Iraqi National Security Adviser Qasim al-Aboudi told Iranian Foreign Minister Abbas Araqchi on Sunday that Baghdad and the Kurdistan Regional Government were taking measures to secure their shared borders with...",
-      "link": "https://www.al-monitor.com/originals/2026/11/iran-presses-border-security-iraqi-security-official-visits-tehran",
-      "published_at": "2026-11-29T14:46:27Z",
-      "ai_summary": "Iran pressed for tighter border security during talks with Iraqi National Security Adviser Qasim al-Aboudi in Tehran, as Baghdad and the Kurdistan Regional Government said they were taking steps to secure the shared border.",
-      "importance": 65,
-      "why": "The item is moderately important because it concerns Iran-Iraq security coordination and border management, which can affect regional stability and cross-border militant activity. It is newsworthy but not a major global development on its own."
-    },
-    {
-      "source": "Haaretz",
-      "title": "NBC Won't Re-Air Ad Urging U.S. End Military Aid to Israel After Pro-Israel Backlash",
-      "summary": "https://www.haaretz.com/us-news/2026-11-27/ty-article/.premium/nbc-wont-re-air-ad-urging-u-s-end-israeli-military-aid-after-backlash/000001a2-1ead-d0a2-afb7-5ebf20200000",
-      "link": "https://www.haaretz.com/us-news/2026-11-27/ty-article/.premium/nbc-wont-re-air-ad-urging-u-s-end-israeli-military-aid-after-backlash/000001a2-1ead-d0a2-afb7-5ebf20200000",
-      "published_at": "2026-11-27T00:00:00Z",
-      "ai_summary": "NBC reportedly decided not to re-air an ad calling on the U.S. to end military aid to Israel after receiving pro-Israel backlash.",
-      "importance": 62,
-      "why": "The item concerns a major U.S. media company, a politically sensitive Israel policy debate, and public backlash influencing broadcast decisions. It is newsworthy but likely narrower in scope than a major geopolitical development or policy change."
+      "title": "Houthis say \u2018peace\u2019 proposal sent to Oman for mediation with Saudis",
+      "summary": "The proposal includes a complete ceasefire, ensuring that airports and ports remain open and free from blockade.",
+      "link": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis",
+      "published_at": "2026-11-30T00:00:00Z",
+      "ai_summary": "Houthis say they sent a peace proposal to Oman for mediation with Saudi Arabia, calling for a complete ceasefire and open airports and ports without blockade.",
+      "importance": 64,
+      "why": "This concerns the Yemen conflict and a potential de-escalation involving Saudi Arabia, which is regionally significant, but the provided text is brief and does not indicate an actual agreement or immediate major change."
     },
     {
       "source": "Haaretz",
@@ -140,31 +170,21 @@
       "summary": "https://www.haaretz.com/israel-news/podcasts/2026-11-27/ty-article-podcast/the-new-yorkers-ruth-margalit-on-chronicling-israel/000001a2-177e-d4fb-afe6-77fed03b0000",
       "link": "https://www.haaretz.com/israel-news/podcasts/2026-11-27/ty-article-podcast/the-new-yorkers-ruth-margalit-on-chronicling-israel/000001a2-177e-d4fb-afe6-77fed03b0000",
       "published_at": "2026-11-27T00:00:00Z",
-      "ai_summary": "Podcast interview with The New Yorker\u2019s Ruth Margalit about writing on Israel, likely focusing on the emotional and journalistic challenges of chronicling the country during a fraught period and comparing concern for it to caring for a sick relative.",
-      "importance": 42,
-      "why": "The item appears to be a commentary/interview piece rather than hard news. It may be of moderate interest to readers following Israel media coverage, journalism, or cultural analysis, but it is less likely to have broad standalone importance without a major new development."
+      "ai_summary": "Podcast interview with The New Yorker writer Ruth Margalit about chronicling Israel, discussing the emotional difficulty of reporting on the country amid conflict and how writing about it can feel like caring for a sick relative.",
+      "importance": 52,
+      "why": "Relevant for readers interested in Israeli current affairs, journalism, and cultural/political commentary. It offers a reflective perspective on how outsiders and insiders narrate Israel during a period of strain, but it is more interpretive than breaking-news-driven."
     }
   ],
   "deep_analysis": [
-    {
-      "source": "Middle East Eye",
-      "title": "The UAE deals in the darkest of politics - its representative should be nowhere near the UN",
-      "summary": "Make no mistake, a vote for Lana Nusseibeh, the UAE's candidate for UN secretary general, is an endorsement of genocide, mass atrocities and war",
-      "link": "https://www.middleeasteye.net/opinion/uaes-deals-dark-politics-its-representative-nowhere-near-the-UN",
-      "published_at": "2026-10-29T14:21:00Z",
-      "ai_summary": "Opinion piece arguing that supporting Lana Nusseibeh as the UAE\u2019s UN secretary general candidate would amount to endorsing genocide, mass atrocities, and war.",
-      "importance": 82,
-      "why": "This is a highly charged political commentary about a UN leadership candidacy and the UAE\u2019s role in international affairs, making it relevant to geopolitics and global governance. It is important because it alleges serious human rights and atrocity-related implications tied to a prominent diplomatic position."
-    },
     {
       "source": "Middle East Eye",
       "title": "From Gaza's ruins, Palestinian women are rising to tell their stories on film",
       "summary": "Mai Masri taught the Gaza Cinema Academy's 25 filmmakers by laptop from Beirut. Watching them work amid Israel's genocide, I could not hold back my tears",
       "link": "https://www.middleeasteye.net/opinion/gazas-ruins-palestinian-women-are-rising-tell-their-stories-film",
       "published_at": "2026-11-23T11:30:00Z",
-      "ai_summary": "A report on Palestinian women filmmakers in Gaza, highlighting Mai Masri\u2019s remote teaching from Beirut and the emotional impact of mentoring 25 young filmmakers amid war and destruction.",
+      "ai_summary": "Mai Masri taught 25 filmmakers at the Gaza Cinema Academy remotely from Beirut, and the story highlights Palestinian women in Gaza using film to tell their experiences amid devastation and war.",
       "importance": 81,
-      "why": "It centers on Gaza, women\u2019s voices, and cultural resistance during an ongoing humanitarian catastrophe, making it both timely and significant."
+      "why": "The piece centers on cultural resilience and testimony from Gaza during a major humanitarian crisis, and it highlights a notable effort to preserve and amplify Palestinian voices through filmmaking."
     },
     {
       "source": "Jadaliyya",
@@ -172,9 +192,9 @@
       "summary": "Organized by\u00a0DC, Maryland, & Virginia Faculty for Academic Freedom and Gaza in Conrtext Collaborative Project; Cosponsored by MESA Task Force on Civil and Human Rights,\u00a0MESA's Committee on Academic Freedom,\u00a0Faculty for Justice in Palestine...",
       "link": "https://www.jadaliyya.com/Details/48207/In-Defense-of-Academic-Freedom-The-Circus-of-Academic-Complicity-with-Nimer-Sultany,-Part-1-18-November",
       "published_at": null,
-      "ai_summary": "Announcement for a panel/event titled \u201cIn Defense of Academic Freedom: The Circus of Academic Complicity with Nimer Sultany, Part 3 (20 November),\u201d organized by regional faculty groups and cosponsored by academic freedom and justice-related organizations.",
-      "importance": 48,
-      "why": "It appears to be an event announcement about academic freedom and Gaza-related advocacy, relevant to faculty and academic activism, but the provided text is brief and mainly promotional rather than substantive news or policy content."
+      "ai_summary": "Announcement for an academic freedom event, \"In Defense of Academic Freedom: The Circus of Academic Complicity with Nimer Sultany, Part 3\" on 20 November, organized by regional faculty groups and cosponsored by MESA committees and related organizations.",
+      "importance": 51,
+      "why": "It appears to be an event notice about academic freedom and Gaza-related advocacy, relevant to faculty and academic politics, but it is mainly promotional rather than substantive news or policy content."
     },
     {
       "source": "Jadaliyya",
@@ -182,9 +202,9 @@
       "summary": "Jadaliyya introduces the launch of \u201cIsrael\u2019s Zombie Economy,\u201d a breakthrough series of broadcasts on Israel\u2019s political economy with Shir Hever in conversation with Jadaliyya Co-Editor Bassam Haddad, in five consecutive parts. The...",
       "link": "https://www.jadaliyya.com/Details/46950/Israel%E2%80%99s-Zombie-Economy-A-Five-Part-Interview-Series",
       "published_at": null,
-      "ai_summary": "Jadaliyya launches a five-part interview series, \u201cIsrael\u2019s Zombie Economy,\u201d featuring Shir Hever in conversation with Bassam Haddad about Israel\u2019s political economy.",
+      "ai_summary": "Jadaliyya announces a five-part interview series, \u201cIsrael\u2019s Zombie Economy,\u201d featuring Shir Hever in conversation with Bassam Haddad about Israel\u2019s political economy.",
       "importance": 48,
-      "why": "It announces a new media/interview series on a significant political-economic topic, but the excerpt is brief and mainly promotional rather than presenting major new findings or events."
+      "why": "It is a media announcement for an interview series on an important political-economic topic, but the text provided is brief and promotional rather than presenting substantive new findings."
     },
     {
       "source": "Jadaliyya",
@@ -192,31 +212,31 @@
       "summary": "Golnar Nikpour,\u00a0The Incarcerated Modern: Prisons and Public Life in Iran\u00a0(Stanford, CA: Stanford University Press, 2024) [This review was originally published in the Fall 2026 issue of\u00a0Arab Studies Journal.\u00a0For more information on the...",
       "link": "https://www.jadaliyya.com/Details/48211/Review-of-The-Incarcerated-Modern-Prisons-and-Public-Life-in-Iran",
       "published_at": null,
-      "ai_summary": "A review of Golnar Nikpour\u2019s 2024 book, The Incarcerated Modern: Prisons and Public Life in Iran, originally published in Arab Studies Journal, examining prisons, incarceration, and their role in shaping public life in Iran.",
-      "importance": 48,
-      "why": "This is a scholarly book review in Middle East studies, relevant to readers interested in Iranian history, prisons, and public life, but it appears to be a specialized academic piece rather than a broadly high-impact article."
+      "ai_summary": "A review of Golnar Nikpour\u2019s The Incarcerated Modern, a 2024 study of prisons and public life in Iran, originally published in Arab Studies Journal.",
+      "importance": 40,
+      "why": "This is a scholarly book review about Iranian prison history and public life, relevant to Middle East studies and modern Iranian history, but the provided text is only a citation-level snippet with no substantive arguments or findings."
     },
     {
       "source": "Carnegie ME",
-      "title": "When the Soldiers Say Stop",
-      "summary": "A recent dispute in Lebanon between a politician and the army commander over Hezbollah\u2019s weapons has deeper roots.",
-      "link": "https://carnegieendowment.org/middle-east/diwan/2026/11/when-the-soldiers-say-stop",
-      "date": "Nov 18, 2026",
+      "title": "Realist Politics and Human Rights in the Middle East",
+      "summary": "In an interview, Stephen Wertheim explains why U.S. liberal internationalists have been absent when it comes to the region\u2019s travails.",
+      "link": "https://carnegieendowment.org/middle-east/diwan/2026/11/realist-politics-and-human-rights-in-the-middle-east",
+      "date": "Nov 24, 2026",
       "published_at": null,
-      "ai_summary": "A political-military dispute in Lebanon over Hezbollah\u2019s weapons reflects deeper underlying tensions.",
-      "importance": 73,
-      "why": "It points to an important and potentially destabilizing conflict involving Lebanon\u2019s army, a politician, and Hezbollah\u2019s armed status, which is a major national and regional issue."
+      "ai_summary": "Stephen Wertheim explains why U.S. liberal internationalists have been notably absent in responding to the Middle East\u2019s crises and political turmoil.",
+      "importance": 63,
+      "why": "The text points to a commentary on U.S. foreign policy and human rights in the Middle East, a region of major geopolitical significance, but it is a brief interview summary rather than a substantive policy development."
     },
     {
       "source": "Carnegie ME",
-      "title": "Filling the Void as Syria\u2019s Transitional Justice Stalls",
-      "summary": "Reconciliation councils are emerging throughout the country to mediate in intracommunal disputes, many from the war years.",
-      "link": "https://carnegieendowment.org/middle-east/diwan/2026/10/filling-the-void-as-syrias-transitional-justice-stalls",
-      "date": "Oct 9, 2026",
+      "title": "Young and Restless in the Middle East",
+      "summary": "In an interview, Mayssoun Sukarieh discusses youths in the region, and how they are being defined and reshaped.",
+      "link": "https://carnegieendowment.org/middle-east/diwan/2026/10/young-and-restless-in-the-middle-east",
+      "date": "Oct 27, 2026",
       "published_at": null,
-      "ai_summary": "Reconciliation councils are emerging across Syria to mediate intracommunal disputes, especially those stemming from the war years, as transitional justice efforts stall.",
-      "importance": 73,
-      "why": "The item highlights an important sign of local conflict-resolution structures filling a governance and justice gap in post-war Syria. It is notable because it reflects broader challenges in transitional justice and social reconciliation, though the detail is brief and not a major standalone policy or security development."
+      "ai_summary": "An interview with Mayssoun Sukarieh about how young people in the Middle East are being defined and reshaped amid regional change.",
+      "importance": 63,
+      "why": "It addresses youth identity and social transformation in a politically significant region, but the text is brief and appears analytical rather than reporting major new events."
     },
     {
       "source": "Responsible Statecraft",
@@ -224,9 +244,9 @@
       "summary": "Democratic voters want Congress to quickly cut off funding for the Iran war and are prepared to punish lawmakers who fail to do so, two new polls suggest.With government funding set to expire on December 11, congressional Democrats are...",
       "link": "https://responsiblestatecraft.org/iran-war-funding-polls/",
       "published_at": "2026-11-25T20:21:46Z",
-      "ai_summary": "Democratic voters are urging Congress to quickly cut funding for the Iran war and may punish lawmakers who do not act, according to two new polls.",
-      "importance": 70,
-      "why": "This is politically significant because it reflects strong voter pressure on congressional Democrats ahead of a funding deadline, potentially affecting legislative negotiations and party strategy."
+      "ai_summary": "Democratic voters want Congress to quickly cut off funding for a potential Iran war and may punish lawmakers who do not act.",
+      "importance": 76,
+      "why": "This is a politically significant polling result tied to an imminent government funding deadline and congressional decision-making, with potential consequences for party strategy and legislation."
     },
     {
       "source": "Drop Site News",
@@ -234,19 +254,19 @@
       "summary": "Shootings of Palestinians have become so frequent that displaced families are placing sandbags on the sides of shelters that face east toward Israeli troops to try and protect themselves from gunfire.",
       "link": "https://www.dropsitenews.com/p/gaza-sandbags-israeli-gunfire-bullets-displaced-tents",
       "published_at": "2026-11-24T16:46:34Z",
-      "ai_summary": "Displaced Palestinians in Gaza are reinforcing tent shelters with sandbags on the sides facing Israeli troops to shield against frequent gunfire.",
-      "importance": 82,
-      "why": "This describes an ongoing civilian safety crisis in Gaza, showing the impact of repeated shootings on displaced families and the humanitarian conditions they face."
+      "ai_summary": "Displaced Palestinians in Gaza are reinforcing tent shelters with sandbags on the sides facing east toward Israeli troops because shootings have become frequent and they are trying to shield themselves from gunfire.",
+      "importance": 89,
+      "why": "The item describes a severe ongoing civilian safety issue in an active conflict zone, involving frequent shootings and improvised protective measures by displaced families."
     },
     {
       "source": "Drop Site News",
-      "title": "Israeli Diplomat Offered Iowa Attorney General Free Trip, Then Asked for Favors",
-      "summary": "FOIA disclosures and hacked email archives show how Israel leverages personal ties with state officials to promote laws prohibiting boycotts as well as other forms of opposition to Israeli policy.",
-      "link": "https://www.dropsitenews.com/p/israel-iowa-attorney-general-brenna-bird",
-      "published_at": "2026-11-19T22:56:45Z",
-      "ai_summary": "The text claims that Israeli diplomatic efforts used personal relationships with U.S. state officials, including offering a free trip to Iowa\u2019s attorney general, to influence legislation against boycotts and other anti-Israel activism.",
-      "importance": 78,
-      "why": "It concerns alleged foreign influence on U.S. state officials and advocacy around controversial anti-boycott laws, which could be politically significant and newsworthy."
+      "title": "\u201cI Didn\u2019t Expect Jenin Could Change So Much\u201d: Reporter Jailed for Nearly 2 Years on Israel\u2019s Destruction",
+      "summary": "Palestinian journalist Mujahed Al-Saadi returned to his hometown after 22 months in prison to find the Jenin refugee camp emptied and the entire area disfigured by a massive Israeli military assault.",
+      "link": "https://www.dropsitenews.com/p/jenin-refugee-camp-israel-operation-iron-wall",
+      "published_at": "2026-11-18T19:15:46Z",
+      "ai_summary": "Palestinian journalist Mujahed Al-Saadi returned home after 22 months in prison to find Jenin refugee camp emptied and heavily damaged by a major Israeli military assault.",
+      "importance": 84,
+      "why": "The item reports on the return of a jailed journalist and the extensive destruction of Jenin refugee camp, highlighting both a personal story and a significant event in the Israeli-Palestinian conflict."
     }
   ]
 }
