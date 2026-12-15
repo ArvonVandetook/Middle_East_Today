@@ -2,7 +2,8 @@ name: Daily Briefing Update
 
 on:
   schedule:
-    - cron: "0 10,22 * * *"  
+    - cron: "0 5,16 * * *"
+      timezone: "America/Los_Angeles"
   workflow_dispatch:       # allows manual run
 
 jobs:

@@ -22,7 +22,7 @@ session.headers.update(HEADERS)
 
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "").strip()
 CHEAP_MODEL = os.getenv("OPENAI_MODEL", "gpt-5.4-mini")
-TOP_STORY_MODEL = os.getenv("TOP_STORY_MODEL", "gpt-5.4")
+TOP_STORY_MODEL = os.getenv("TOP_STORY_MODEL", "gpt-6.3-astra")
 
 client = OpenAI(api_key=OPENAI_API_KEY) if OPENAI_API_KEY else None
 
@@ -2067,8 +2067,10 @@ def generate_top_story(events, clusters, sitrep=None):
     ])
     
     try:
+        model_options = {"reasoning_effort": "medium"} if TOP_STORY_MODEL == "gpt-6.3-astra" else {}
         r = client.chat.completions.create(
             model=TOP_STORY_MODEL,
+            **model_options,
             messages=[
                 {
                     "role": "system",
