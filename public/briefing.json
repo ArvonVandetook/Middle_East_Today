@@ -1,16 +1,77 @@
 {
-  "generated_at": "2026-12-14T01:28:51.146040Z",
-  "top_story": "Israeli military violence on 12\u201313 December deepened the civilian trauma already defining Gaza and the wider Palestinian arena, with the killing of a newly engaged man, the extraction of a baby from the womb of a mother killed in a strike, and the death of a Palestinian girl in attacks that also hit a tent despite the nominal ceasefire. These incidents point less to isolated battlefield error than to a pattern in which family spaces, shelters, and moments of ordinary life remain exposed, reinforcing public despair and the collapse of any meaningful sense of protection. In Yemen, the same day brought a sharp escalation around the Saudi-Houthi front: a Saudi strike on a detention facility in Saada reportedly killed dozens, then a Houthi attack killed four Aden coastguards after they seized a vessel suspected of carrying Iranian arms. The combined picture is a region where armed actors are answering force with force while civilians and low-level security personnel absorb the immediate cost, making de-escalation harder and grievance cycles deeper.",
+  "generated_at": "2026-12-15T01:45:37.441473Z",
+  "top_story": "Saudi-led coalition airstrikes on Yemen\u2019s key ports threaten the main routes for food and fuel imports, putting millions at risk of shortages. In two cases documented on December 12 and 14, Israeli soldiers subjected Palestinians under their control to direct violence. Israeli forces killed Munir Rami Qadah hours after his engagement, and soldiers used Ahmed al-Sweirki as a human shield. The cases illustrate how military operations endanger civilians at close quarters, while strikes on Yemen\u2019s import routes extend the threat to households far beyond the targeted ports.",
   "top_developments": [
     {
       "source": "Al Monitor",
-      "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
-      "summary": "Dec 12 (Reuters) - Yemen's Houthi-run Saba news agency said on Saturday at least 55 people were killed and 27 injured in Saudi airstrikes it said targeted a detention facility in the northern city of Saada a day earlier. Saudi Arabia's...",
-      "link": "https://www.al-monitor.com/originals/2026/12/dozens-killed-saudi-strike-detention-facility-yemen-houthi-run-agency-says",
-      "published_at": "2026-12-12T17:46:30Z",
-      "ai_summary": "Houthi-run media said Saudi airstrikes hit a detention facility in Saada, Yemen, killing at least 55 people and injuring 27; Saudi Arabia has not yet commented in the excerpt.",
-      "importance": 92,
-      "why": "The report describes a major civilian casualty event in Yemen involving the Saudi-led war, making it highly newsworthy and significant for human rights, conflict, and regional security coverage."
+      "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
+      "summary": "DUBAI, Dec 14 (Reuters) - Tehran has issued orders aimed at breaking a US naval blockade that tell its armed forces to strike US ships \"if they come closer then a certain distance,\" top Iranian security official Mohsen Rezaei said in an...",
+      "link": "https://www.al-monitor.com/originals/2026/12/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says",
+      "published_at": "2026-12-14T20:46:28Z",
+      "ai_summary": "Iran reportedly issued orders instructing its armed forces to strike US ships if they approach within a certain distance, according to top security official Mohsen Rezaei.",
+      "importance": 90,
+      "why": "This is highly important because it suggests a potential direct military confrontation between Iran and US naval forces, which could escalate regional tensions and affect global security and shipping."
+    },
+    {
+      "source": "Middle East Eye",
+      "title": "\u2018A human slaughterhouse\u2019: The full story behind this photo",
+      "summary": "The photograph of Ahmed al-Sweirki being used as a human shield by Israeli soldiers captured one moment. What came before and after was a nightmare of death, torture and survival",
+      "link": "https://www.middleeasteye.net/news/human-slaughterhouse-full-story-behind-photo",
+      "published_at": "2026-12-14T08:19:00Z",
+      "ai_summary": "The photo shows Ahmed al-Sweirki being used as a human shield by Israeli soldiers, but the full story reveals a longer nightmare involving violence, torture, death, and survival before and after that moment.",
+      "importance": 95,
+      "why": "The piece documents alleged severe human rights abuses in a conflict setting and explains the broader context behind an iconic image, making it highly significant for understanding the event and its implications."
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
+      "summary": "Judge Tarek Bitar has issued summonses for ex-prime minister Hassan Diab and others.",
+      "link": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast",
+      "published_at": "2026-12-14T00:00:00Z",
+      "ai_summary": "A Lebanese judge has issued summonses for former Prime Minister Hassan Diab and dozens of others in connection with the Beirut port explosion investigation.",
+      "importance": 87,
+      "why": "This is a major development in a high-profile accountability case tied to the devastating Beirut port blast, involving senior political figures and likely affecting Lebanon\u2019s domestic politics and justice process."
+    },
+    {
+      "source": "Haaretz",
+      "title": "New Israeli Leadership 'Better' for Expanding Abraham Accords, Trump Says",
+      "summary": "https://www.haaretz.com/us-news/2026-12-14/ty-article/.premium/trump-says-saudi-arabia-might-join-the-abraham-accords-pretty-soon/000001a2-720f-d313-adbb-7baf4a310000",
+      "link": "https://www.haaretz.com/us-news/2026-12-14/ty-article/.premium/trump-says-saudi-arabia-might-join-the-abraham-accords-pretty-soon/000001a2-720f-d313-adbb-7baf4a310000",
+      "published_at": "2026-12-14T00:00:00Z",
+      "ai_summary": "Trump said new Israeli leadership would be better for expanding the Abraham Accords and suggested Saudi Arabia might join soon.",
+      "importance": 72,
+      "why": "This is politically significant because it concerns U.S. foreign policy, Israel\u2019s leadership, and the potential expansion of normalization agreements in the Middle East, including Saudi Arabia."
+    },
+    {
+      "source": "Drop Site News",
+      "title": "\u201cWe Are the Weapon\u201d: Pro-Hezbollah Protests in Lebanon Enter Third Week",
+      "summary": "Hezbollah supporters have taken to the streets in Lebanon every day this month in protest of a government court case targeting the group over its weapons used to fight Israel.",
+      "link": "https://www.dropsitenews.com/p/hezbollah-protests-lebanon-government-weapons-israel",
+      "published_at": "2026-12-14T23:14:28Z",
+      "ai_summary": "Hezbollah supporters in Lebanon have been protesting daily for three weeks over a government court case concerning the group\u2019s weapons and role in fighting Israel.",
+      "importance": 71,
+      "why": "This is significant because it reflects ongoing domestic instability in Lebanon, highlights tensions over Hezbollah\u2019s armed status, and has implications for Lebanese politics and regional security."
+    },
+    {
+      "source": "Carnegie ME",
+      "title": "Who Lost Israel\u2019s Election?",
+      "summary": "Gadi Eisenkot returned the state elite to power, but it may not necessarily be the end for Benjamin Netanyahu\u2019s populism.",
+      "link": "https://carnegieendowment.org/middle-east/diwan/2026/12/who-won-or-lost-israels-election",
+      "date": "Dec 14, 2026",
+      "published_at": null,
+      "ai_summary": "An analysis of Israel\u2019s election outcome suggesting that Gadi Eisenkot helped restore the state elite to power, but Benjamin Netanyahu\u2019s populist influence may still endure.",
+      "importance": 64,
+      "why": "It concerns Israeli politics and election outcomes, highlighting a potentially significant shift in power while noting the continued relevance of Netanyahu\u2019s populism."
+    },
+    {
+      "source": "Al Monitor",
+      "title": "US asks secretive terrorism court to deport Iraqi man accused of al Qaeda ties",
+      "summary": "By Dan Rosenzweig-ZiffWASHINGTON, Dec 14 (Reuters) - The US Justice Department has asked a secretive federal court to deport an Iraqi permanent resident accused of leading an al Qaeda cell, marking only the second time in 30 years that the...",
+      "link": "https://www.al-monitor.com/originals/2026/12/us-asks-secretive-terrorism-court-deport-iraqi-man-accused-al-qaeda-ties",
+      "published_at": "2026-12-15T00:46:29Z",
+      "ai_summary": "The US Justice Department asked a secretive federal court to deport an Iraqi permanent resident accused of leading an al Qaeda cell, a rare move in a little-used terrorism-related legal process.",
+      "importance": 89,
+      "why": "This is a significant national security and legal news item involving alleged al Qaeda ties, deportation proceedings, and the use of an unusually secretive federal court, which makes it broadly important for security, immigration, and judicial process coverage."
     },
     {
       "source": "Middle East Eye",
@@ -18,70 +79,19 @@
       "summary": "Munir Rami Qadah's family says soldiers beat him in an adjacent room before gunfire rang out",
       "link": "https://www.middleeasteye.net/news/family-could-hear-his-screams-israeli-forces-kill-palestinian-groom-hours-after-engagement",
       "published_at": "2026-12-12T15:25:00Z",
-      "ai_summary": "Israeli forces killed Palestinian groom Munir Rami Qadah hours after his engagement, according to his family, who say they heard his screams and that soldiers beat him in an adjacent room before gunfire.",
-      "importance": 91,
-      "why": "The report describes a fatal military incident involving a civilian at a highly significant personal moment, with potential implications for conflict coverage, human rights concerns, and public attention."
+      "ai_summary": "Israeli forces killed Palestinian groom Munir Rami Qadah hours after his engagement, with his family saying they heard his screams and that soldiers beat him in an adjacent room before gunfire.",
+      "importance": 92,
+      "why": "The headline and description report a fatal incident involving Israeli forces and a newly engaged Palestinian man, which is highly newsworthy due to the loss of life, the conflict context, and the likely public and political relevance."
     },
     {
       "source": "Al Jazeera",
-      "title": "Eisenkot takes over as autopilot strikes hit Gaza\u2019s shrinking \u2018kill zone\u2019",
-      "summary": "Israel\u2019s new PM puts Gaza strikes on military autopilot as creeping berms lock 65 percent of Gaza Strip off limits.",
-      "link": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill",
-      "published_at": "2026-12-13T00:00:00Z",
-      "ai_summary": "The piece says Israel\u2019s new prime minister is continuing Gaza airstrikes in an automated, military-driven way while expanding restricted areas that now make about 65% of the Strip off-limits.",
-      "importance": 84,
-      "why": "It describes a significant development in the Gaza conflict: leadership change, ongoing strikes, and the expansion of a de facto exclusion zone affecting most of the territory."
-    },
-    {
-      "source": "Haaretz",
-      "title": "Hundreds of Anti-Eisenkot Protesters Clash With Police, Chant 'Death to Arabs'",
-      "summary": "https://www.haaretz.com/israel-news/israel-politics/2026-12-12/ty-article/.premium/protests-to-be-held-in-tel-aviv-for-and-against-eisenkots-government/000001a2-6af8-d505-a1e2-ebfb1e8a0000",
-      "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-12/ty-article/.premium/protests-to-be-held-in-tel-aviv-for-and-against-eisenkots-government/000001a2-6af8-d505-a1e2-ebfb1e8a0000",
-      "published_at": "2026-12-12T00:00:00Z",
-      "ai_summary": "Hundreds of protesters opposed to Eisenkot clashed with police and chanted hateful slogans including 'Death to Arabs' during demonstrations in Tel Aviv.",
-      "importance": 78,
-      "why": "The item reports politically charged protests involving clashes with police and explicit hate speech, making it relevant for understanding Israeli domestic unrest and escalation in political tensions."
-    },
-    {
-      "source": "Carnegie ME",
-      "title": "China\u2019s Evolving Footprint in Iraq",
-      "summary": "In an interview, Liping Mian discusses her findings from a recent trip to the Gulf country to study climate and environmental issues.",
-      "link": "https://carnegieendowment.org/middle-east/diwan/2026/12/chinas-evolving-footprint-in-iraq",
-      "date": "Dec 11, 2026",
-      "published_at": null,
-      "ai_summary": "An interview with Liping Mian discusses her recent trip to Iraq and her research on climate and environmental issues, set against the broader theme of China\u2019s growing role in the country.",
-      "importance": 32,
-      "why": "The item appears to be a relatively niche interview focused on research findings and regional dynamics rather than a major breaking development. It is relevant for readers interested in China-Iraq relations, climate policy, and Gulf environmental issues, but the text provided is brief and lacks concrete new policy or geopolitical details."
-    },
-    {
-      "source": "Al Monitor",
-      "title": "Gaza doctors say saved baby from womb of mother killed in Israeli strike",
-      "summary": "Doctors in Gaza said they had managed to rescue a baby from the womb of his deceased mother on Saturday, shortly after she and her husband were killed in an Israeli strike. The husband and wife were among seven people killed by Israeli...",
-      "link": "https://www.al-monitor.com/originals/2026/12/gaza-doctors-say-saved-baby-womb-mother-killed-israeli-strike",
-      "published_at": "2026-12-12T15:30:23Z",
-      "ai_summary": "Doctors in Gaza said they saved a baby from the womb of his mother after she and her husband were killed in an Israeli strike, an incident that highlights the civilian toll of the conflict.",
-      "importance": 91,
-      "why": "The story is highly newsworthy because it involves multiple civilian deaths, a rescue operation under extreme conditions, and a direct example of the human impact of the Gaza conflict. It is likely to draw significant international attention."
-    },
-    {
-      "source": "Middle East Eye",
-      "title": "In West Bank hospitals, doctors and patients are paying the price of austerity",
-      "summary": "As Israel withholds Palestinian revenues, salary cuts, reduced working days and a recruitment freeze are threatening patients' access to care",
-      "link": "https://www.middleeasteye.net/opinion/west-bank-hospitals-doctors-patients-paying-price-austerity",
-      "published_at": "2026-12-12T12:45:00Z",
-      "ai_summary": "West Bank hospitals are struggling under austerity measures as withheld Palestinian revenues trigger salary cuts, fewer working days, and a recruitment freeze, putting patient access to care at risk.",
-      "importance": 85,
-      "why": "The text describes a direct impact on healthcare delivery and patient access in the West Bank, tied to a broader political and financial crisis. It is important because it affects essential medical services and a large population under ongoing pressure."
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
-      "summary": "Hezbollah is worried the referral of the case is \u2018existential\u2019, analysts say.",
-      "link": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis",
-      "published_at": "2026-12-13T00:00:00Z",
-      "ai_summary": "The article says Hezbollah sees the referral of an explosives case as potentially existential, and that this has helped trigger street protests and a broader crisis in Beirut.",
-      "importance": 83,
-      "why": "It concerns Hezbollah, a major armed political actor in Lebanon, and suggests a significant escalation with possible implications for internal stability and power dynamics in Beirut."
+      "title": "Engineers struggle to rebuild hospitals damaged in Israel\u2019s war on Gaza",
+      "summary": "Engineers at Gaza\u2019s al-Shifa Hospital dismantle damaged machines to keep essential medical equipment running.",
+      "link": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza",
+      "published_at": "2026-12-14T00:00:00Z",
+      "ai_summary": "Engineers at Gaza\u2019s al-Shifa Hospital are dismantling damaged machines to keep essential medical equipment running amid wartime destruction.",
+      "importance": 87,
+      "why": "This reflects urgent wartime healthcare infrastructure damage and the improvised efforts needed to maintain life-saving medical services in Gaza."
     },
     {
       "source": "Haaretz",
@@ -89,91 +99,111 @@
       "summary": "https://www.haaretz.com/middle-east-news/2026-12-12/ty-article/oil-prices-fall-as-new-israeli-government-eases-risk-of-unilateral-iran-attack/000001a2-68a0-d54c-aff7-efb02daf0000",
       "link": "https://www.haaretz.com/middle-east-news/2026-12-12/ty-article/oil-prices-fall-as-new-israeli-government-eases-risk-of-unilateral-iran-attack/000001a2-68a0-d54c-aff7-efb02daf0000",
       "published_at": "2026-12-12T00:00:00Z",
-      "ai_summary": "Oil prices fell after Israel\u2019s new government was seen as reducing the risk of a unilateral strike on Iran, easing fears of a regional supply disruption.",
-      "importance": 74,
-      "why": "The article links a major geopolitical development in the Middle East to global energy markets. Israel-Iran tensions can materially affect oil prices, shipping risk, and broader market sentiment, making it economically significant even if the immediate move is market-driven rather than a lasting policy change."
+      "ai_summary": "Oil prices fell after a new Israeli government appeared to reduce the perceived risk of a unilateral strike on Iran, easing geopolitical tension in the market.",
+      "importance": 72,
+      "why": "This is moderately important because it links Middle East geopolitical risk directly to global oil prices, which can affect energy markets, inflation expectations, and investor sentiment."
     },
     {
       "source": "Al Monitor",
-      "title": "Netanyahu says 'We've only just begun' after protest ends in violence",
-      "summary": "By Miro MamanTEL AVIV, Dec 13 (Reuters) - Thousands of right-wing demonstrators rallied in Tel Aviv against Israel's new government, and dozens were arrested as they blocked a highway overnight into Sunday, after former prime minister...",
-      "link": "https://www.al-monitor.com/originals/2026/12/netanyahu-says-weve-only-just-begun-after-protest-ends-violence",
-      "published_at": "2026-12-13T11:46:30Z",
-      "ai_summary": "Thousands of right-wing demonstrators rallied in Tel Aviv against Israel's new government; the protest ended in violence, with dozens arrested after blocking a highway overnight.",
+      "title": "Saudi crown prince urges G20 to secure key shipping lanes as Houthi threats mount",
+      "summary": "The crown prince, who remained in Saudi Arabia rather than attending the gathering in person, called on leaders to safeguard the security of the Strait of Hormuz and the Bab el Mandeb Strait.",
+      "link": "https://www.al-monitor.com/originals/2026/12/saudi-crown-prince-urges-g20-secure-key-shipping-lanes-houthi-threats-mount",
+      "published_at": "2026-12-14T19:24:55Z",
+      "ai_summary": "Saudi Arabia\u2019s crown prince urged G20 leaders to protect the Strait of Hormuz and Bab el Mandeb amid rising Houthi threats, highlighting the need to secure key shipping lanes.",
       "importance": 81,
-      "why": "This is a politically significant public unrest event in Israel involving a large demonstration against the new government, highway disruption, and arrests, which makes it notable for domestic stability and political tensions."
+      "why": "The statement concerns major global trade chokepoints and regional security. Any disruption to these shipping lanes can affect oil transport, maritime trade, and international stability, giving it significant geopolitical and economic importance."
     },
     {
       "source": "Middle East Eye",
-      "title": "\u2018Death to Arabs\u2019: Thousands of Israelis take to Tel Aviv streets against new government",
-      "summary": "Ben Gvir joined the demonstration, where protesters threatened Arab lawmakers, while thousands at a nearby rally expressed support for the new government",
-      "link": "https://www.middleeasteye.net/news/death-arabs-thousands-israelis-take-tel-aviv-streets-against-new-government",
-      "published_at": "2026-12-13T11:04:00Z",
-      "ai_summary": "Thousands of Israelis demonstrated in Tel Aviv against the new government, with reports that protesters chanted anti-Arab slogans and threatened Arab lawmakers, while a nearby rally showed support for the government.",
-      "importance": 85,
-      "why": "This is a politically significant event involving mass protests, extremist rhetoric, and tensions around Israel\u2019s new government, with potential implications for domestic stability and intercommunal relations."
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Houthi drone downed near Riyadh as fighting in Yemen\u2019s Taiz intensifies",
-      "summary": "Yemen\u2019s armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
-      "link": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies",
-      "published_at": "2026-12-13T00:00:00Z",
-      "ai_summary": "Yemen\u2019s armed forces say they carried out 68 attacks on Houthi positions in Taiz as fighting for control of the city intensified, while a Houthi drone was reportedly downed near Riyadh.",
-      "importance": 77,
-      "why": "The item reflects significant military escalation in Yemen, including heavy attacks around Taiz and a drone threat reaching near Saudi Arabia\u2019s capital, which could affect regional security and diplomacy."
+      "title": "UK-made munition apparently used in Saudi air strike that killed 57 in Yemen",
+      "summary": "Fragments recovered from Friday's Saudi strike on a Houthi-run detention centre in Saada appear to show the use of a British-made bomb guidance system",
+      "link": "https://www.middleeasteye.net/news/uk-made-munition-apparently-used-saudi-airstrike-killed-57-yemen",
+      "published_at": "2026-12-14T14:43:00Z",
+      "ai_summary": "Fragments from a Saudi air strike on a Houthi-run detention centre in Saada, Yemen, appear to indicate the use of a British-made bomb guidance system, after a strike that killed 57 people.",
+      "importance": 89,
+      "why": "The report is highly significant because it suggests potential UK involvement in a deadly strike causing heavy civilian casualties, with implications for arms exports, international law, and the Yemen conflict."
     }
   ],
   "regional_analysis": [
     {
+      "source": "Al Jazeera",
+      "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
+      "summary": "Local officials blame Houthi attacks for civilian casualties, attack on amputee centre at al-Thawra General Hospital.",
+      "link": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen",
+      "published_at": "2026-12-14T00:00:00Z",
+      "ai_summary": "A hospital in Taiz was struck amid escalating fighting in Yemen, with local officials blaming Houthi attacks and reporting civilian casualties, including an attack on an amputee centre at al-Thawra General Hospital.",
+      "importance": 83,
+      "why": "The report describes an attack on a medical facility and civilian casualties during intensified conflict in Yemen, which is highly significant due to the humanitarian impact and potential violation of laws protecting hospitals."
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+      "summary": "Al Jazeera maps 54 foreign arrangements in 18 countries signed since the 2023 start of the genocidal war on Gaza.",
+      "link": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions",
+      "published_at": "2026-12-14T00:00:00Z",
+      "ai_summary": "Al Jazeera reports that Israeli arms companies have expanded overseas manufacturing through 54 foreign arrangements in 18 countries since the start of the Gaza war, apparently to reduce exposure to boycotts and sanctions.",
+      "importance": 83,
+      "why": "The report suggests a significant strategic response by the Israeli defense industry to international pressure, with implications for sanctions evasion, arms production, and geopolitics across multiple countries."
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Why has Iran struck Kuwait\u2019s airbase again?",
+      "summary": "Tehran is targeting US military infrastructure to disrupt efforts to bypass its restrictions on Hormuz, experts say.",
+      "link": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
+      "published_at": "2026-12-14T00:00:00Z",
+      "ai_summary": "Iran has struck Kuwait\u2019s airbase again to target U.S. military infrastructure and try to disrupt efforts to bypass its restrictions on the Strait of Hormuz, according to experts.",
+      "importance": 79,
+      "why": "This is geopolitically significant because it involves Iran, U.S. military infrastructure, and regional security around the Strait of Hormuz, a critical global energy chokepoint."
+    },
+    {
+      "source": "Al Monitor",
+      "title": "Morocco appoints first ambassador to Israel: What to know",
+      "summary": "Israel and Morocco recently agreed to upgrade their respective diplomatic missions to embassies, and defense firms in both countries signed a cooperation deal.",
+      "link": "https://www.al-monitor.com/originals/2026/12/morocco-appoints-first-ambassador-israel-what-know",
+      "published_at": "2026-12-14T21:52:25Z",
+      "ai_summary": "Morocco appointed its first ambassador to Israel after both countries upgraded diplomatic missions to embassies and defense firms signed a cooperation deal.",
+      "importance": 77,
+      "why": "This marks a notable diplomatic development between Morocco and Israel, reflecting normalization and deepening bilateral ties with potential regional security and political significance."
+    },
+    {
+      "source": "Al Monitor",
+      "title": "Iran's Araghchi meets African leaders in push for minerals, closer Sahel ties",
+      "summary": "Iranian engagement with Niger, Mali and Burkina Faso comes as Russia deepens its ties with the three African states.",
+      "link": "https://www.al-monitor.com/originals/2026/12/irans-araghchi-meets-african-leaders-push-minerals-closer-sahel-ties",
+      "published_at": "2026-12-14T19:07:34Z",
+      "ai_summary": "Iran is expanding diplomatic outreach to Niger, Mali, and Burkina Faso, seeking mineral partnerships and stronger ties in the Sahel as Russia also increases its influence there.",
+      "importance": 75,
+      "why": "The item reflects a notable shift in regional geopolitics: Iran is seeking deeper economic and strategic access in the resource-rich Sahel, while competing great-power influence from Russia is also rising. This could matter for sanctions, mineral supply chains, and security alignments in West Africa."
+    },
+    {
       "source": "Haaretz",
-      "title": "It's Curtains Down on Netanyahu's Government. He Won't Be Going Quietly",
-      "summary": "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-magazine/.premium/its-curtains-down-on-netanyahus-government-he-wont-be-going-quietly/000001a2-5fe0-dae2-a9af-7feacabb0000",
-      "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-magazine/.premium/its-curtains-down-on-netanyahus-government-he-wont-be-going-quietly/000001a2-5fe0-dae2-a9af-7feacabb0000",
-      "published_at": "2026-12-10T00:00:00Z",
-      "ai_summary": "The article argues that Netanyahu\u2019s government is nearing collapse, but Netanyahu is likely to resist leaving power quietly and may escalate political conflict as his coalition unravels.",
-      "importance": 84,
-      "why": "It concerns a major shift in Israeli politics and the possible end of Netanyahu\u2019s government, which has implications for domestic governance, elections, and regional policy."
+      "title": "Israel Arrests 9 as Settlers Block Roads, Throw Stones During West Bank Outpost Removal",
+      "summary": "https://www.haaretz.com/west-bank/2026-12-14/ty-article/.premium/israel-arrests-nine-during-removal-of-illegal-west-bank-outpost/000001a2-7180-d7a0-a3ae-71e9c4e20000",
+      "link": "https://www.haaretz.com/west-bank/2026-12-14/ty-article/.premium/israel-arrests-nine-during-removal-of-illegal-west-bank-outpost/000001a2-7180-d7a0-a3ae-71e9c4e20000",
+      "published_at": "2026-12-14T00:00:00Z",
+      "ai_summary": "Israel arrested 9 people after settlers blocked roads and threw stones during the removal of an illegal West Bank outoutpost.",
+      "importance": 72,
+      "why": "The incident involves violent resistance to state enforcement in the West Bank and could affect regional security, Israeli domestic politics, and tensions around settlements."
     },
     {
       "source": "Al Monitor",
-      "title": "New Israel FM acknowledges 'human tragedy' in Gaza",
-      "summary": "Israel's new foreign minister vowed Sunday to turn around the \"catastrophic\" handling of international relations by ousted prime minister Benjamin Netanyahu, acknowledging the \"human tragedy\" unfolding in Gaza. A day after sometimes...",
-      "link": "https://www.al-monitor.com/originals/2026/12/new-israel-fm-acknowledges-human-tragedy-gaza",
-      "published_at": "2026-12-13T13:30:26Z",
-      "ai_summary": "Israel\u2019s new foreign minister criticized Netanyahu\u2019s foreign-policy handling as catastrophic and acknowledged the human tragedy in Gaza, signaling a possible shift in tone.",
-      "importance": 76,
-      "why": "The headline and excerpt indicate a notable change in Israel\u2019s diplomatic messaging during an ongoing major conflict, which has regional and international significance."
-    },
-    {
-      "source": "Al Monitor",
-      "title": "In Beirut theatre, survivors of Israel's Hezbollah device blasts tell their stories",
-      "summary": "Blinded, deafened or left with amputations, survivors of Israel's attacks on Hezbollah devices two years ago are telling their stories on a Beirut stage in a production blending drama and dark comedy. Before launching a two-month war on...",
-      "link": "https://www.al-monitor.com/originals/2026/12/beirut-theatre-survivors-israels-hezbollah-device-blasts-tell-their-stories",
-      "published_at": "2026-12-13T01:30:33Z",
-      "ai_summary": "A Beirut theatre production is giving voice to survivors of Israel\u2019s attacks on Hezbollah devices, with people who were blinded, deafened, or amputated sharing their experiences through a mix of drama and dark comedy.",
-      "importance": 70,
-      "why": "The story is newsworthy because it covers the human impact of a significant regional conflict and a cultural response in Beirut that helps survivors tell their stories. It is moderately important due to its relevance to the Israel-Hezbollah conflict and its public-facing portrayal of trauma and resilience."
+      "title": "Top Vatican cardinal holds call with Iranian president, urges dialogue for peace",
+      "summary": "By Joshua McElweeVATICAN CITY, Dec 14 (Reuters) - A top Vatican official expressed Pope Leo's concern about the situation in the Middle East to Iranian President Masoud Pezeshkian on Monday, the Vatican said, in an unusual direct phone...",
+      "link": "https://www.al-monitor.com/originals/2026/12/top-vatican-cardinal-holds-call-iranian-president-urges-dialogue-peace",
+      "published_at": "2026-12-14T19:46:31Z",
+      "ai_summary": "A top Vatican cardinal spoke by phone with Iranian President Masoud Pezeshkian to convey Pope Leo\u2019s concern about the Middle East and urge dialogue for peace.",
+      "importance": 66,
+      "why": "The call involves high-level diplomatic engagement between the Vatican and Iran on Middle East tensions, which is notable but not a major global breaking event."
     },
     {
       "source": "Haaretz",
-      "title": "Eisenkot Is the Anti-Netanyahu. That's What Israel Needs to Erase Bibi-ism",
-      "summary": "https://www.haaretz.com/israel-news/israel-politics/2026-12-11/ty-article/.premium/eisenkots-anti-netanyahu-qualities-are-just-what-israel-needs-to-erase-bibi-ism/000001a2-616e-ddd5-afe6-7bfecd170000",
-      "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-11/ty-article/.premium/eisenkots-anti-netanyahu-qualities-are-just-what-israel-needs-to-erase-bibi-ism/000001a2-616e-ddd5-afe6-7bfecd170000",
-      "published_at": "2026-12-11T00:00:00Z",
-      "ai_summary": "The article argues that Gadi Eisenkot represents the kind of restrained, security-minded, non-personality-driven leadership Israel needs as an antidote to Benjamin Netanyahu\u2019s style of rule.",
-      "importance": 62,
-      "why": "It is a political opinion piece about a potentially significant Israeli leadership alternative and the broader effort to move beyond Netanyahu-era politics, but it is not itself a major breaking-news event."
-    },
-    {
-      "source": "Al Monitor",
-      "title": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority",
-      "summary": "DUBAI, Dec 12 (Reuters) - Iranian Supreme Leader Ayatollah Mojtaba Khamenei on Saturday rejected calls by some clerics to act as a \"marja\", or top Shi'ite Muslim authority, Iranian state media reported.\"While grateful ... I do not consider...",
-      "link": "https://www.al-monitor.com/originals/2026/12/irans-khamenei-rejects-calls-act-top-shiite-muslim-authority",
-      "published_at": "2026-12-12T15:46:31Z",
-      "ai_summary": "Iranian Supreme Leader Ayatollah Mojtaba Khamenei rejected calls from some clerics for him to serve as a marja, the highest Shi'ite religious authority, according to Iranian state media.",
-      "importance": 58,
-      "why": "The item concerns Iran\u2019s supreme leader and the religious-political hierarchy, which is relevant regionally and for understanding leadership legitimacy, but it is a relatively narrow domestic religious/political development rather than a major geopolitical event."
+      "title": "Will Eisenkot Let Jewish Supremacist Netanyahu-Backers off the Hook?",
+      "summary": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-13/ty-article/.highlight/will-eisenkot-let-jewish-supremacist-netanyahu-backers-off-the-hook/000001a2-708f-d313-adbb-79afd9100000",
+      "link": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-13/ty-article/.highlight/will-eisenkot-let-jewish-supremacist-netanyahu-backers-off-the-hook/000001a2-708f-d313-adbb-79afd9100000",
+      "published_at": "2026-12-13T00:00:00Z",
+      "ai_summary": "The article appears to question whether Gadi Eisenkot will avoid holding Netanyahu\u2019s nationalist supporters accountable, focusing on tensions around Jewish supremacy and political responsibility.",
+      "importance": 52,
+      "why": "It concerns Israeli politics and accountability within Netanyahu\u2019s camp, but the prompt only provides a headline and link without article text, limiting confidence in specifics."
     }
   ],
   "deep_analysis": [
@@ -183,9 +213,29 @@
       "summary": "On October 18, 2026, Iran's Football League Organization announced that men would no longer be permitted to attend women's football matches. The prohibition extended beyond spectators to journalists, photographers, camera operators, and...",
       "link": "https://www.jadaliyya.com/Details/49235/Who-Gets-to-Watch-Women-Play-The-Contradictory-Politics-of-Women%E2%80%99s-Football-in-Iran",
       "published_at": null,
-      "ai_summary": "Iran\u2019s Football League Organization announced that men would be barred from attending women\u2019s football matches, extending the restriction to male journalists, photographers, and camera operators as well.",
-      "importance": 88,
-      "why": "The policy is politically and socially significant because it directly affects gender access, media coverage, and women\u2019s sports in Iran, highlighting broader debates about women\u2019s public participation and state control."
+      "ai_summary": "Iran announced in October 2026 that men would no longer be allowed to attend women\u2019s football matches, extending the ban beyond spectators to media and production staff, highlighting the contradictory politics and gender restrictions surrounding women\u2019s football in Iran.",
+      "importance": 92,
+      "why": "This is a notable policy change affecting gender access, sports participation, and media coverage in Iran, and it illustrates broader tensions between women\u2019s visibility in sport and state-imposed restrictions."
+    },
+    {
+      "source": "Middle East Eye",
+      "title": "\u2018Death to Arabs\u2019: Thousands of Israelis take to Tel Aviv streets against new government",
+      "summary": "Ben Gvir joined the demonstration, where protesters threatened Arab lawmakers, while thousands at a nearby rally expressed support for the new government",
+      "link": "https://www.middleeasteye.net/news/death-arabs-thousands-israelis-take-tel-aviv-streets-against-new-government",
+      "published_at": "2026-12-13T11:04:00Z",
+      "ai_summary": "Thousands of Israelis protested in Tel Aviv against the new government, with far-right politician Ben Gvir present and some demonstrators threatening Arab lawmakers, while a nearby rally backed the government.",
+      "importance": 85,
+      "why": "The event reflects significant political polarization in Israel, includes reported threats targeting Arab lawmakers, and involves a large-scale public demonstration with a prominent political figure present."
+    },
+    {
+      "source": "Jadaliyya",
+      "title": "In Defense of Academic Freedom: The Circus of Academic Complicity with Nimer Sultany, Part 4 (3 December)",
+      "summary": "Organized by\u00a0DC, Maryland, & Virginia Faculty for Academic Freedom and Gaza in Conrtext Collaborative Project; Cosponsored by MESA Task Force on Civil and Human Rights,\u00a0MESA's Committee on Academic Freedom,\u00a0Faculty for Justice in Palestine...",
+      "link": "https://www.jadaliyya.com/Details/49232/In-Defense-of-Academic-Freedom-The-Circus-of-Academic-Complicity-with-Nimer-Sultany,-Part-4-3-December",
+      "published_at": null,
+      "ai_summary": "Announcement for a discussion titled \u201cIn Defense of Academic Freedom: The Circus of Academic Complicity with Nimer Sultany, Part 4,\u201d organized by regional faculty groups and cosponsored by MESA-related academic freedom and Palestine solidarity organizations.",
+      "importance": 70,
+      "why": "The text is an event announcement tied to academic freedom, Palestine advocacy, and faculty organizing, which may be relevant to scholars, activists, and university communities. It appears to be informational rather than urgent or broadly newsworthy."
     },
     {
       "source": "Jadaliyya",
@@ -193,19 +243,9 @@
       "summary": "The student movement of solidarity with Palestine that exploded on US campuses in 2023 has had unpredictable and at times astonishing results. It transformed US electoral politics and helped turn US public opinion on Israel and Palestine...",
       "link": "https://www.jadaliyya.com/Details/49244/Refusing-Coerced-Complicity-New-Divestment-Campaigns-Target-Retirement-Funds",
       "published_at": null,
-      "ai_summary": "The article argues that the campus Palestine solidarity movement has had major ripple effects in US politics and public opinion, and is now inspiring new divestment campaigns aimed at retirement funds to stop investment in companies seen as complicit in Israel\u2019s actions.",
-      "importance": 84,
-      "why": "It connects a major campus protest wave to broader political and financial strategies, showing how activism is expanding from symbolic protest to targeted economic pressure through retirement-fund divestment campaigns."
-    },
-    {
-      "source": "Jadaliyya",
-      "title": "In Defense of Academic Freedom: The Circus of Academic Complicity Part 1 (15 October)",
-      "summary": "Organized by\u00a0DC, Maryland, & Virginia Faculty for Academic Freedom and Gaza in Conrtext Collaborative Project; Cosponsored by MESA Task Force on Civil and Human Rights,\u00a0MESA's Committee on Academic Freedom,\u00a0Faculty for Justice in Palestine...",
-      "link": "https://www.jadaliyya.com/Details/47993/In-Defense-of-Academic-Freedom-The-Circus-of-Academic-Complicity-15-October",
-      "published_at": null,
-      "ai_summary": "An academic event titled \"In Defense of Academic Freedom: The Circus of Academic Complicity Part 1\" scheduled for 15 October, organized by DC, Maryland, and Virginia Faculty for Academic Freedom and Gaza, with multiple cosponsors including MESA committees and Faculty for Justice in Palestine.",
-      "importance": 70,
-      "why": "This appears to be a notable academic freedom and Gaza-related event with several institutional cosponsors, suggesting relevance to higher education, civil rights, and political advocacy, but it is primarily an event announcement rather than a major policy or breaking news item."
+      "ai_summary": "The text introduces new divestment campaigns aimed at retirement funds, framed as part of the student-led Palestine solidarity movement that emerged on US campuses in 2023 and influenced US politics and public opinion on Israel-Palestine.",
+      "importance": 64,
+      "why": "It appears to discuss a broader political and financial activism campaign with potential real-world impact, but the provided text is only an introductory fragment and does not include concrete findings or outcomes."
     },
     {
       "source": "Carnegie ME",
@@ -214,30 +254,9 @@
       "link": "https://carnegieendowment.org/middle-east/diwan/2026/12/hezbollahs-position-is-increasingly-untenable",
       "date": "Dec 3, 2026",
       "published_at": null,
-      "ai_summary": "Hezbollah\u2019s protests over the government\u2019s decision regarding its confiscated explosives are revealing weakening political and operational vulnerabilities.",
-      "importance": 75,
-      "why": "This is a meaningful political-security development because it suggests Hezbollah is under pressure and potentially losing leverage. However, the text is brief and only indicates exposure of vulnerabilities, not a major confirmed shift, so the importance is significant but not maximal."
-    },
-    {
-      "source": "Carnegie ME",
-      "title": "Realist Politics and Human Rights in the Middle East",
-      "summary": "In an interview, Stephen Wertheim explains why U.S. liberal internationalists have been absent when it comes to the region\u2019s travails.",
-      "link": "https://carnegieendowment.org/middle-east/diwan/2026/11/realist-politics-and-human-rights-in-the-middle-east",
-      "date": "Nov 24, 2026",
-      "published_at": null,
-      "ai_summary": "Stephen Wertheim argues that U.S. liberal internationalists have largely been absent from debates over the Middle East\u2019s crises, highlighting a gap between their universalist rhetoric and their actual engagement with the region's political and human rights problems.",
+      "ai_summary": "Hezbollah\u2019s protests over the government\u2019s handling of its confiscated explosives are revealing growing weaknesses in the group\u2019s position.",
       "importance": 63,
-      "why": "This is moderately important because it addresses U.S. foreign policy thinking, liberal internationalism, and human rights in a major geopolitical region, though it appears to be a commentary/interview rather than a breaking event."
-    },
-    {
-      "source": "Responsible Statecraft",
-      "title": "A war crimes denier could soon become UN secretary-general",
-      "summary": "Lana Nusseibeh, until this month the UAE\u2019s minister of state and prior to that ambassador to the United Nations, has emerged as a front-runner to become the next U.N. secretary-general, a shocking development even in the annals of the...",
-      "link": "https://responsiblestatecraft.org/lana-nusseibeh-un-secretary-general/",
-      "published_at": "2026-12-09T05:05:02Z",
-      "ai_summary": "The text reports that Lana Nusseibeh, a former UAE minister of state and former UN ambassador, has emerged as a leading candidate to become the next UN secretary-general, which the article frames as a surprising and controversial development.",
-      "importance": 86,
-      "why": "This is a major international political development involving leadership of the United Nations, with potential implications for global diplomacy and human rights concerns raised by the article\u2019s framing."
+      "why": "The text indicates a politically significant shift: a major nonstate actor is showing vulnerabilities during a dispute over confiscated explosives. This suggests implications for Hezbollah\u2019s leverage, internal strength, and relations with the government, but the excerpt is brief and does not describe a broader crisis in detail."
     },
     {
       "source": "War on the Rocks",
@@ -245,19 +264,19 @@
       "summary": "The past year brought some major developments in international affairs, including the U.S. capture and removal of Venezuelan President Nicol&#225;s Maduro, war with Iran and its many consequences, the Houthis capturing more territory in...",
       "link": "https://warontherocks.com/what-surprised-us-in-2026/",
       "published_at": "2026-12-09T19:30:35Z",
-      "ai_summary": "The text previews a year-in-review discussion of major international affairs developments in 2026, highlighting the U.S. capture and removal of Venezuelan President Nicol\u00e1s Maduro and war with Iran, along with other consequential events.",
+      "ai_summary": "The article discusses major international affairs developments in 2026, including the capture and removal of Venezuelan President Nicol\u00e1s Maduro, war with Iran and its consequences, and the Houthis capturing more territory.",
       "importance": 80,
-      "why": "It appears to describe significant geopolitical events with broad international consequences, making it highly newsworthy and likely important for readers interested in world affairs."
+      "why": "It appears to cover significant geopolitical events involving multiple countries and conflicts, suggesting broad international importance and likely major policy and security implications."
     },
     {
-      "source": "Drop Site News",
-      "title": "The Coming Fight Over the U.S.-Israel Military Alliance",
-      "summary": "Congress stripped a controversial plan from the NDAA that would have legally bound the U.S. military to Israel, setting up a fight over aid in the new Congress.",
-      "link": "https://www.dropsitenews.com/p/ndaa-defense-bill-united-states-israel",
-      "published_at": "2026-12-10T17:35:03Z",
-      "ai_summary": "Congress removed a controversial NDAA provision that would have legally tied the U.S. military to Israel, but the issue is likely to resurface as a broader fight over aid in the new Congress.",
-      "importance": 82,
-      "why": "It involves U.S.-Israel defense policy and congressional control over military commitments and aid, a politically significant issue with likely future legislative conflict."
+      "source": "Responsible Statecraft",
+      "title": "Defying voters, Congress fails to block Iran war funding",
+      "summary": "The Senate voted overwhelmingly to advance the House-passed, short-term government spending bill hours before funding was due to expire. The continuing resolution did not include any language to restrict or remove funding for the Iran war....",
+      "link": "https://responsiblestatecraft.org/senate-iran-war-funding/",
+      "published_at": "2026-12-11T22:36:55Z",
+      "ai_summary": "The Senate advanced a short-term government spending bill without restricting Iran war funding, despite efforts to block it.",
+      "importance": 76,
+      "why": "This is politically significant because it involves congressional funding decisions, war powers, and a direct conflict between voter sentiment and legislative action."
     }
   ]
 }
