@@ -1,117 +1,56 @@
 {
-  "generated_at": "2026-12-19T03:19:42.294165Z",
-  "top_story": "A month-old girl died of hypothermia in Gaza, bringing the winter death toll to 19 as Israel\u2019s blockade restricts access to essential aid. Israeli forces have held Amal Rifi, 60, without charge or cancer treatment for two months since detaining her as she tried to return to Gaza. Despite protests over Israeli arms maker Elbit Systems\u2019 role in the Gaza war, Germany awarded the company $5 billion in contracts. A decade-long deal to manufacture Israeli-designed missiles in Germany signals Berlin\u2019s willingness to deepen defense ties with Israel despite public opposition over the war\u2019s civilian toll.",
+  "generated_at": "2026-12-19T17:26:30.142129Z",
+  "top_story": "The Trump administration advanced nearly $7 billion in arms sales to Israel, including $6 billion in offensive weapons, despite opposition from congressional Democrats. Israeli Prime Minister Gadi Eisenkot warned that Israel could launch a full-scale assault on Gaza unless Hamas disarms within four months. Hamas accused Eisenkot of disregarding the ceasefire after he said Israeli troops would remain in Gaza for years to come. The threat of renewed war compounds the risks civilians already face under the ceasefire, illustrated by Israel\u2019s two-month detention of Amal Rifi, 60, without charge or access to cancer treatment.",
   "top_developments": [
     {
       "source": "Al Monitor",
-      "title": "Trump administration moved to send $7 billion in arms to Israel, NY Times reports",
-      "summary": "Dec 18 (Reuters) - The Trump administration moved to advance nearly $7 billion in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported on Friday, citing State Department...",
-      "link": "https://www.al-monitor.com/originals/2026/12/trump-administration-moved-send-7-billion-arms-israel-ny-times-reports",
+      "title": "Trump administration moves to send Israel nearly $7 billion in arms, officials say",
+      "summary": "By Humeyra PamukDec 18 (Reuters) - The Trump administration moved to advance nearly $7 billion in weapons, mostly offensive arms, to Israel despite opposition from some senior congressional Democrats, aUS official told Reuters.A State...",
+      "link": "https://www.al-monitor.com/originals/2026/12/trump-administration-moves-send-israel-nearly-7-billion-arms-officials-say",
       "published_at": "2026-12-19T02:46:27Z",
-      "ai_summary": "The Trump administration moved to approve nearly $7 billion in offensive weapons sales to Israel, according to a New York Times report cited by Reuters, despite opposition from some senior congressional Democrats.",
-      "importance": 86,
-      "why": "This involves a major U.S. foreign policy and defense transfer to Israel worth billions of dollars, with potential implications for the Israel-Gaza conflict, congressional oversight, and U.S. domestic politics."
-    },
-    {
-      "source": "Middle East Eye",
-      "title": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide",
-      "summary": "Berlin will manufacture Israeli-designed missiles on German soil under a decade-long agreement with Elbit Systems",
-      "link": "https://www.middleeasteye.net/news/germany-awards-israels-elbit-5bn-contracts-despite-protests-over-its-role-gaza-genocide",
-      "published_at": "2026-12-18T16:25:00Z",
-      "ai_summary": "Germany has awarded Elbit Systems contracts worth $5 billion, including a decade-long agreement to manufacture Israeli-designed missiles in Germany, despite protests over Elbit\u2019s role in the Gaza war.",
-      "importance": 94,
-      "why": "This is highly important because it involves a very large defense contract, major Germany-Israel military cooperation, and politically sensitive allegations tied to the Gaza conflict and protests."
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Canada\u2019s commitment to international law stops at Palestine",
-      "summary": "A new tribunal report lays bare the extent of Canadian complicity in Israel\u2019s crimes, past and present.",
-      "link": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine",
-      "published_at": "2026-12-18T00:00:00Z",
-      "ai_summary": "The piece argues that Canada selectively applies international law: it publicly supports legal norms, but in practice enables or tolerates Israeli abuses against Palestinians, making it complicit in past and present crimes.",
-      "importance": 83,
-      "why": "It addresses foreign policy, international law, and human rights, and makes a serious allegation about Canadian state complicity that could matter to readers tracking Canada\u2019s role in the Israel-Palestine conflict."
-    },
-    {
-      "source": "Haaretz",
-      "title": "Netanyahu's Last Resort: Unleashing Kahanist Mobs on Israel's Arabs",
-      "summary": "https://www.haaretz.com/israel-news/israel-security/2026-12-18/ty-article/.premium/anti-arab-riots-are-netanyahus-last-resort-to-topple-eisenkot/000001a2-85e8-d04e-adbf-c5fb12c40000",
-      "link": "https://www.haaretz.com/israel-news/israel-security/2026-12-18/ty-article/.premium/anti-arab-riots-are-netanyahus-last-resort-to-topple-eisenkot/000001a2-85e8-d04e-adbf-c5fb12c40000",
-      "published_at": "2026-12-18T00:00:00Z",
-      "ai_summary": "Article argues that Netanyahu may be using or tolerating anti-Arab violence and Kahanist street mobs as a political tactic to destabilize opponents, specifically Eisenkot, and preserve power.",
-      "importance": 82,
-      "why": "This is a politically significant opinion/reporting piece about potential incitement, extremist mobilization, and intra-Israel power struggles involving the prime minister, with implications for public safety and democratic stability."
-    },
-    {
-      "source": "Drop Site News",
-      "title": "Lana Nusseibeh, Candidate for Top UN Job, Assisted UAE's Favors to Jeffrey Epstein",
-      "summary": "As an official in the UAE&#8217;s foreign ministry, Nusseibeh helped arrange for Jeffrey Epstein to attend a private event in the Abu Dhabi desert, according to emails released by the Department of Justice.",
-      "link": "https://www.dropsitenews.com/p/lana-nusseibeh-jeffrey-epstein-united-nations-uae",
-      "published_at": "2026-12-16T14:49:21Z",
-      "ai_summary": "Lana Nusseibeh, a candidate for a top UN position, was reported to have helped facilitate Jeffrey Epstein\u2019s attendance at a private event in Abu Dhabi while serving in the UAE foreign ministry, based on DOJ-released emails.",
-      "importance": 82,
-      "why": "The item is significant because it alleges involvement by a prominent diplomat and UN candidate in arranging access for Jeffrey Epstein, connecting a high-profile international appointment to a major scandal. It may affect reputational and political scrutiny."
-    },
-    {
-      "source": "Carnegie ME",
-      "title": "When Connectivity Isn\u2019t Prosperity",
-      "summary": "In Jordan\u2019s borderlands with Syria, cross-border trade is on the rise but local populations aren\u2019t benefitting.",
-      "link": "https://carnegieendowment.org/middle-east/diwan/2026/12/when-connectivity-isnt-prosperity",
-      "date": "Dec 18, 2026",
-      "published_at": null,
-      "ai_summary": "Jordan\u2019s border regions with Syria are seeing more cross-border trade, but nearby communities are not sharing in the economic gains.",
-      "importance": 74,
-      "why": "The item highlights a disconnect between increased trade connectivity and local development in a geopolitically sensitive border area. This is important for understanding regional economic policy, inequality, and post-conflict border dynamics."
-    },
-    {
-      "source": "Al Monitor",
-      "title": "Iraq militia rejects weapons confiscations, defying prime minister",
-      "summary": "By Maher Nazeh, Muayad Hameed, Ahmed Saeed and Yasmine GhaniaJURF AL-SAKHAR, Iraq, Dec 18 (Reuters) - An Iraqi Shi'ite militia allied with Iran on Friday expressed defiance as the Iraqi prime minister's deadline expired for the group's...",
-      "link": "https://www.al-monitor.com/originals/2026/12/iraq-militia-rejects-weapons-confiscations-defying-prime-minister",
-      "published_at": "2026-12-18T11:46:30Z",
-      "ai_summary": "An Iraqi Shi'ite militia aligned with Iran rejected weapons confiscation orders as the Iraqi prime minister\u2019s deadline expired, signaling defiance of the central government.",
-      "importance": 86,
-      "why": "The story involves an Iran-aligned armed group openly challenging Iraq\u2019s prime minister over weapons control, which is significant for Iraq\u2019s internal security, state authority, and regional influence dynamics."
-    },
-    {
-      "source": "Middle East Eye",
-      "title": "Gaza infant dies from hypothermia as winter death toll reaches 19",
-      "summary": "As winter batters Gaza, health officials warn more children will die unless Israel allows essential aid into the besieged Strip",
-      "link": "https://www.middleeasteye.net/news/gaza-infant-dies-hypothermia-winter",
-      "published_at": "2026-12-18T12:32:00Z",
-      "ai_summary": "A Gaza infant has died from hypothermia amid severe winter conditions, and health officials warn that more children may die unless essential aid is allowed into the Strip.",
+      "ai_summary": "The Trump administration advanced nearly $7 billion in weapons sales to Israel, mostly offensive arms, despite objections from some senior congressional Democrats.",
       "importance": 92,
-      "why": "This is a major humanitarian crisis involving the death of an infant and an escalating winter-related toll in Gaza, with urgent implications for child survival and aid access."
+      "why": "This is highly important because it involves a very large U.S. arms transfer to Israel, significant implications for U.S. foreign policy and the Israel-Gaza conflict, and potential congressional opposition over the scale and nature of the weapons package."
+    },
+    {
+      "source": "Middle East Eye",
+      "title": "Eisenkot threatens full-scale assault on Gaza unless Hamas disarms within four months",
+      "summary": "Leaked recording reveals new prime minister does not expect Hamas to disarm and warns 'targeted killings' will continue",
+      "link": "https://www.middleeasteye.net/news/gadi-eisenkot-hamas-four-months-disarm-war-gaza-restart",
+      "published_at": "2026-12-19T12:46:00Z",
+      "ai_summary": "Leaked recording says the new prime minister warned that if Hamas does not disarm within four months, Israel may launch a full-scale assault on Gaza, and that targeted killings would continue.",
+      "importance": 95,
+      "why": "This is highly important because it suggests a major escalation in the Gaza conflict, reveals the position of a new Israeli prime minister, and includes a leaked statement about future military policy and Hamas disarmament. It could affect regional security, diplomacy, and ongoing hostilities."
     },
     {
       "source": "Al Jazeera",
-      "title": "Israeli military to remain in Gaza \u2018a very long time\u2019: Eisenkot",
-      "summary": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
-      "link": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot",
-      "published_at": "2026-12-18T00:00:00Z",
-      "ai_summary": "Israeli military leader Eisenkot said troops will remain in Gaza for a very long time until the war\u2019s objectives, including destroying Hamas, are achieved.",
-      "importance": 79,
-      "why": "This is a significant statement about the duration and likely scope of Israel\u2019s military presence in Gaza, with major implications for the conflict and regional stability."
+      "title": "\u2018We need justice\u2019: Families mourn Nepali soldiers killed by Israel in Syria",
+      "summary": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+      "link": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria",
+      "published_at": "2026-12-19T00:00:00Z",
+      "ai_summary": "Families of four Nepali UN peacekeepers killed in an Israeli attack on a UN post in southern Syria are mourning their loss and demanding accountability.",
+      "importance": 87,
+      "why": "The item involves the deaths of UN peacekeepers in a cross-border military attack, raising issues of international law, accountability, and regional security. It is significant because it affects multiple countries, the UN, and ongoing conflict dynamics in Syria."
     },
     {
       "source": "Haaretz",
-      "title": "Israel Approves Over 3,000 West Bank Settlement Homes, a First Under Eisenkot",
-      "summary": "https://www.haaretz.com/west-bank/2026-12-17/ty-article/.premium/israel-clears-plans-for-3-028-west-bank-settlement-homes-a-first-under-eisenkot/000001a2-8348-d3e4-adb3-f7c9c7d10000",
-      "link": "https://www.haaretz.com/west-bank/2026-12-17/ty-article/.premium/israel-clears-plans-for-3-028-west-bank-settlement-homes-a-first-under-eisenkot/000001a2-8348-d3e4-adb3-f7c9c7d10000",
-      "published_at": "2026-12-17T00:00:00Z",
-      "ai_summary": "Israel approved plans for 3,028 new West Bank settlement homes, marking the first such approval under Eisenkot.",
+      "title": "Aid Groups Say Gaza Aid Curbs Persist Under New Israeli Government",
+      "summary": "https://www.haaretz.com/gaza/2026-12-19/ty-article/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government/000001a2-8c3f-deb3-adbe-ccffbb9f0000",
+      "link": "https://www.haaretz.com/gaza/2026-12-19/ty-article/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government/000001a2-8c3f-deb3-adbe-ccffbb9f0000",
+      "published_at": "2026-12-19T00:00:00Z",
+      "ai_summary": "Aid organizations say restrictions on humanitarian access to Gaza are continuing under Israel\u2019s new government, limiting the flow of supplies and complicating relief operations.",
       "importance": 82,
-      "why": "The decision is politically significant because it expands settlements in the occupied West Bank, can affect Israeli-Palestinian tensions, and may influence relations with allies and future peace negotiations."
+      "why": "This concerns an ongoing humanitarian crisis in Gaza and the policy of the new Israeli government, making it highly relevant for regional conflict, aid access, and civilian welfare."
     },
     {
       "source": "Drop Site News",
-      "title": "\u201cOf Great Value to Israeli Hasbara\u201d: Israel Quietly Contracts With DC Think Tank",
-      "summary": "The Middle East Media Research Institute, known for its selective translations of Arabic and Persian news broadcasts into English, has signed a $160,000 contract with the Israeli government.",
-      "link": "https://www.dropsitenews.com/p/memri-israeli-hasbara",
-      "published_at": "2026-12-18T20:44:19Z",
-      "ai_summary": "MEMRI, a think tank known for selectively translating Arabic and Persian media into English, has signed a $160,000 contract with the Israeli government.",
-      "importance": 63,
-      "why": "This is notable because it reveals a financial relationship between a media-translation think tank and the Israeli government, raising questions about influence, messaging, and the role of translated content in public diplomacy or propaganda."
+      "title": "Israel Ramps Up Targeted Killings of Palestinian Police in Gaza",
+      "summary": "Israel&#8217;s targeting of police in Gaza is imposing &#8220;a social and security reality that makes continued life in the Gaza Strip impossible,&#8221; the Palestinian Center for Human Rights said.",
+      "link": "https://www.dropsitenews.com/p/gaza-police-interior-ministry-israel-killings-security-hamas",
+      "published_at": "2026-12-16T19:30:59Z",
+      "ai_summary": "Israel is increasing targeted killings of Palestinian police in Gaza, which the Palestinian Center for Human Rights says is making life in the Gaza Strip impossible.",
+      "importance": 83,
+      "why": "The item concerns the escalation of violence in Gaza and the targeting of police forces, which has major humanitarian and security implications and could affect the broader conflict."
     },
     {
       "source": "Al Monitor",
@@ -119,31 +58,91 @@
       "summary": "By Simon LewisDec 18 (Reuters) - The UN Security Council adopted a resolution setting out howUNIFIL peacekeepers will withdraw from Lebanon during 2027 after nearly five decades, with the 15-member body voting on Friday in favor of terms...",
       "link": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon",
       "published_at": "2026-12-18T18:46:30Z",
-      "ai_summary": "The UN Security Council approved a resolution outlining the phased withdrawal of UNIFIL peacekeepers from Lebanon during 2027, ending nearly five decades of deployment.",
+      "ai_summary": "The UN Security Council approved a resolution outlining a phased withdrawal of UNIFIL peacekeepers from Lebanon in 2027, ending nearly five decades of deployment.",
       "importance": 85,
-      "why": "This is a significant international security and diplomacy decision involving the UN, Lebanon, and peacekeeping operations that have lasted for decades, with implications for regional stability and future UN presence."
+      "why": "This is a major international security and diplomacy decision involving the UN Security Council, the future of a long-running peacekeeping mission, and stability in Lebanon and the wider region."
+    },
+    {
+      "source": "Middle East Eye",
+      "title": "Israel detains elderly woman returning to Gaza and denies her cancer treatment",
+      "summary": "Amal Rifi, 60, has been held without charge or medical treatment for two months after Israeli forces detained her en route to Gaza to spend her final months with family",
+      "link": "https://www.middleeasteye.net/news/israel-detains-elderly-woman-returning-gaza-and-denies-her-cancer-treatment",
+      "published_at": "2026-12-18T14:14:00Z",
+      "ai_summary": "Amal Rifi, 60, has reportedly been held without charge for two months after Israeli forces detained her while she was traveling to Gaza to spend her final months with family, and she has been denied medical treatment for cancer.",
+      "importance": 92,
+      "why": "The report involves a serious alleged human-rights and medical-care issue affecting an elderly cancer patient held without charge, which is highly consequential and likely of public and humanitarian interest."
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+      "summary": "People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering.",
+      "link": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+      "published_at": "2026-12-19T00:00:00Z",
+      "ai_summary": "The piece reports that an Israeli air attack in central Gaza killed a mother and her teenage daughter, amid worsening conditions from Israeli restrictions, winter cold, rising child deaths, and limited aid access.",
+      "importance": 79,
+      "why": "This is a significant civilian casualty report from the Gaza conflict and also reflects broader humanitarian deterioration affecting children, aid delivery, and living conditions."
+    },
+    {
+      "source": "Haaretz",
+      "title": "Netanyahu's Last Resort: Unleashing Kahanist Mobs on Israel's Arabs",
+      "summary": "https://www.haaretz.com/israel-news/israel-security/2026-12-18/ty-article/.premium/anti-arab-riots-are-netanyahus-last-resort-to-topple-eisenkot/000001a2-85e8-d04e-adbf-c5fb12c40000",
+      "link": "https://www.haaretz.com/israel-news/israel-security/2026-12-18/ty-article/.premium/anti-arab-riots-are-netanyahus-last-resort-to-topple-eisenkot/000001a2-85e8-d04e-adbf-c5fb12c40000",
+      "published_at": "2026-12-18T00:00:00Z",
+      "ai_summary": "The article argues that Netanyahu is allegedly relying on anti-Arab riots and Kahanist mobs as a desperate political strategy to undermine Eisenkot and maintain power.",
+      "importance": 72,
+      "why": "It concerns major Israeli political conflict, alleged incitement and anti-Arab violence, and the use of extremist actors as a potential last-resort tactic in a high-stakes leadership struggle."
+    },
+    {
+      "source": "Drop Site News",
+      "title": "Lana Nusseibeh, Candidate for Top UN Job, Assisted UAE's Favors to Jeffrey Epstein",
+      "summary": "As an official in the UAE&#8217;s foreign ministry, Nusseibeh helped arrange for Jeffrey Epstein to attend a private event in the Abu Dhabi desert, according to emails released by the Department of Justice.",
+      "link": "https://www.dropsitenews.com/p/lana-nusseibeh-jeffrey-epstein-united-nations-uae",
+      "published_at": "2026-12-16T14:49:21Z",
+      "ai_summary": "Lana Nusseibeh, a candidate for a top UN job, was reported to have helped arrange Jeffrey Epstein's attendance at a private event in the Abu Dhabi desert while serving in the UAE foreign ministry.",
+      "importance": 78,
+      "why": "This is notable because it links a high-profile UN candidate to assistance for Jeffrey Epstein, a figure associated with major criminal and reputational controversies, raising questions about judgment and public accountability."
+    },
+    {
+      "source": "Al Monitor",
+      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+      "summary": "By Mahmoud HasanoDAMASCUS, Dec 19 (Reuters) - Syria and Nepal on Saturday called for an independent, United Nations-led probe into the killing of four Nepalese peacekeepersin Israeli artillery fire on Wednesday in the buffer zone between...",
+      "link": "https://www.al-monitor.com/originals/2026/12/syria-nepal-push-independent-un-probe-israeli-fire-killed-four-peacekeepers",
+      "published_at": "2026-12-19T13:46:29Z",
+      "ai_summary": "Syria and Nepal are calling for an independent United Nations-led investigation into Israeli artillery fire that killed four Nepalese peacekeepers in the buffer zone.",
+      "importance": 81,
+      "why": "The item involves the deaths of UN peacekeepers, allegations against Israeli military fire, and a demand for an independent UN probe, making it a significant international security and diplomatic incident."
+    },
+    {
+      "source": "Middle East Eye",
+      "title": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide",
+      "summary": "Berlin will manufacture Israeli-designed missiles on German soil under a decade-long agreement with Elbit Systems",
+      "link": "https://www.middleeasteye.net/news/germany-awards-israels-elbit-5bn-contracts-despite-protests-over-its-role-gaza-genocide",
+      "published_at": "2026-12-18T16:25:00Z",
+      "ai_summary": "Germany awarded Elbit Systems a $5bn contract to produce Israeli-designed missiles in Germany under a decade-long agreement, despite protests over Elbit\u2019s role in Gaza.",
+      "importance": 91,
+      "why": "This is a major defense procurement and political controversy involving a large multibillion-dollar contract, international arms cooperation, and allegations related to the Gaza conflict, making it highly significant geopolitically and economically."
     }
   ],
   "regional_analysis": [
     {
-      "source": "Al Monitor",
-      "title": "Aid groups say Gaza aid curbs persist under new Israeli government",
-      "summary": "By Emma Farge and Olivia Le PoidevinGENEVA, Dec 18 (Reuters) - The change in Israeli government a week ago has not yet resulted in any easing of restrictions on aid flows into Gaza, where shortages of essential aid items like medicines and...",
-      "link": "https://www.al-monitor.com/originals/2026/12/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government",
-      "published_at": "2026-12-18T16:46:31Z",
-      "ai_summary": "Aid organizations said restrictions on humanitarian aid entering Gaza have not eased a week after Israel\u2019s new government took office, leaving shortages of medicines and other essentials unresolved.",
-      "importance": 81,
-      "why": "The item concerns an ongoing humanitarian crisis affecting civilians in Gaza and the policy position of Israel\u2019s new government, making it highly relevant for regional conflict, aid access, and international response."
+      "source": "Al Jazeera",
+      "title": "Iran targets ship-to-ship transfers \u2013 can it drive down Hormuz shipping?",
+      "summary": "The IRGC says tankers swapping cargo at sea will be watched \u2018with greater sensitivity and seriousness\u2019.",
+      "link": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+      "published_at": "2026-12-19T00:00:00Z",
+      "ai_summary": "Iran\u2019s Revolutionary Guard says it will more closely monitor ship-to-ship cargo transfers at sea, a move that could increase pressure on tanker traffic linked to the Strait of Hormuz.",
+      "importance": 79,
+      "why": "This is geopolitically significant because the Strait of Hormuz is a critical global oil shipping route. Any heightened Iranian scrutiny of tanker transfers could affect maritime risk, insurance, and energy markets."
     },
     {
       "source": "Al Jazeera",
-      "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
-      "summary": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
-      "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
-      "published_at": "2026-12-18T00:00:00Z",
-      "ai_summary": "Iran is demanding compensation from five Arab countries and warning it will respond to any country that supports a U.S. naval blockade of its ports.",
+      "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+      "summary": "Israeli forces close 50 checkpoints and restrict movement across the territory, claiming unspecified \u2018security threats\u2019.",
+      "link": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank",
+      "published_at": "2026-12-19T00:00:00Z",
+      "ai_summary": "Israeli forces shut roads and closed 50 checkpoints across the occupied West Bank, citing unspecified security threats and tightening movement restrictions.",
       "importance": 79,
-      "why": "The statement signals a serious escalation in regional tensions, involving multiple countries and the threat of retaliatory action if a blockade is supported."
+      "why": "This affects civilian movement across an entire occupied territory, signals an escalation in restrictions, and may have broad humanitarian, economic, and security implications."
     },
     {
       "source": "Al Monitor",
@@ -151,19 +150,9 @@
       "summary": "Israeli Prime Minister Gadi Eisenkot appealed Friday for calm and his government vowed to protect journalists after right-wing protesters harassed media in often violent demonstrations initiated by his predecessor Benjamin Netanyahu. Since...",
       "link": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-urges-calm-after-violent-protests",
       "published_at": "2026-12-18T20:30:19Z",
-      "ai_summary": "Gadi Eisenkot urged calm after right-wing protests turned violent, and his government pledged to protect journalists from harassment by demonstrators linked to Benjamin Netanyahu.",
+      "ai_summary": "Israeli Prime Minister Gadi Eisenkot called for calm after violent right-wing protests and said his government would protect journalists targeted during demonstrations linked to former Prime Minister Benjamin Netanyahu.",
       "importance": 75,
-      "why": "It involves a major political transition in Israel, public unrest, and a government response to violence and threats against journalists, all of which are highly newsworthy."
-    },
-    {
-      "source": "Haaretz",
-      "title": "Israel Can \u2013 and Must \u2013 Get Out of Syria Now",
-      "summary": "https://www.haaretz.com/israel-news/israel-politics/2026-12-17/ty-article-magazine/.premium/israel-can-and-must-get-out-of-syria-now/000001a2-844c-de8a-abe2-9c5cba9e0000",
-      "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-17/ty-article-magazine/.premium/israel-can-and-must-get-out-of-syria-now/000001a2-844c-de8a-abe2-9c5cba9e0000",
-      "published_at": "2026-12-17T00:00:00Z",
-      "ai_summary": "The article argues that Israel should end its military presence and involvement in Syria immediately, warning that continued intervention is strategically harmful and morally unsustainable.",
-      "importance": 74,
-      "why": "It concerns Israeli foreign and security policy in a volatile regional conflict, with implications for military strategy, diplomacy, and regional stability. The piece is likely opinionated rather than breaking news, but it addresses a significant policy debate."
+      "why": "It involves political unrest, threats to press freedom, and the response of a national government, making it a significant current-events development."
     },
     {
       "source": "Haaretz",
@@ -171,71 +160,51 @@
       "summary": "https://www.haaretz.com/israel-news/israel-politics/2026-12-15/ty-article/.premium/eisenkot-made-the-right-call-but-still-caved-to-netanyahus-poison-machine/000001a2-7905-d3e4-adb3-fdcda8ac0000",
       "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-15/ty-article/.premium/eisenkot-made-the-right-call-but-still-caved-to-netanyahus-poison-machine/000001a2-7905-d3e4-adb3-fdcda8ac0000",
       "published_at": "2026-12-15T00:00:00Z",
-      "ai_summary": "The article argues that Eisenkot is pushing for an October 7 inquiry but is still yielding to Netanyahu\u2019s political attack apparatus, weakening the effort\u2019s credibility.",
+      "ai_summary": "The article argues that Eisenkot and the government are moving toward an October 7 inquiry, but that they are still yielding to Netanyahu\u2019s political pressure and attack machine.",
       "importance": 72,
-      "why": "The piece concerns a major Israeli political and security issue: accountability for the October 7 events and the internal power struggle around forming an inquiry. It is relevant for understanding current Israeli politics, but it is primarily an opinion analysis rather than a breaking policy change."
+      "why": "This is a politically significant Haaretz commentary about Israel\u2019s handling of the October 7 investigation, internal government dynamics, and Netanyahu\u2019s influence over the process."
+    },
+    {
+      "source": "Haaretz",
+      "title": "Tens of Thousands Expected at Pro-Netanyahu Rallies Nationwide After Week of Violent Unrest",
+      "summary": "https://www.haaretz.com/israel-news/2026-12-19/ty-article/.premium/tens-of-thousands-expected-at-pro-netanyahu-rallies-after-week-of-violent-unrest/000001a2-8eb0-deb3-adbe-cef5c15f0000",
+      "link": "https://www.haaretz.com/israel-news/2026-12-19/ty-article/.premium/tens-of-thousands-expected-at-pro-netanyahu-rallies-after-week-of-violent-unrest/000001a2-8eb0-deb3-adbe-cef5c15f0000",
+      "published_at": "2026-12-19T00:00:00Z",
+      "ai_summary": "Article about large pro-Netanyahu rallies expected across Israel following a week of violent unrest, highlighting political mobilization and tensions after the disturbances.",
+      "importance": 72,
+      "why": "This is a significant national political and security-related development in Israel, involving mass rallies, the prime minister, and recent violent unrest. It likely reflects broader instability and public response, making it important for monitoring domestic politics and public order."
     },
     {
       "source": "Al Jazeera",
-      "title": "Q&A: US envoy Tom Barrack discusses Iraq\u2019s disarmament plan with Al Jazeera",
-      "summary": "Special envoy to Iraq and Syria says US seeks to \u2018encourage, assist and usher, not to control\u2019 Iraqi government.",
-      "link": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera",
-      "published_at": "2026-12-18T00:00:00Z",
-      "ai_summary": "US special envoy Tom Barrack discussed Iraq\u2019s disarmament plan, saying the United States wants to encourage and assist the Iraqi government rather than control it.",
-      "importance": 69,
-      "why": "It concerns U.S.-Iraq relations and Iraq\u2019s disarmament efforts, which can affect regional security and political dynamics."
-    },
-    {
-      "source": "Al Monitor",
-      "title": "'Break from everything': GTA gives Iranian gamers respite from war",
-      "summary": "Iranian gamer Amir spent a year saving for \"Grand Theft Auto VI\", and hours downloading it -- one of many in his country seeking out the violent megahit in the depths of war with the United States. Nearly 10 months into the conflict, which...",
-      "link": "https://www.al-monitor.com/originals/2026/12/break-everything-gta-gives-iranian-gamers-respite-war",
-      "published_at": "2026-12-18T14:30:23Z",
-      "ai_summary": "The article says Iranian gamers, amid a long war with the United States, are turning to Grand Theft Auto as a form of escape and respite from daily stress and hardship. It highlights one gamer who saved for a year and spent hours downloading the game, illustrating its strong pull in Iran despite the violent conflict.",
-      "importance": 65,
-      "why": "It captures a notable cultural and human-interest angle on how people use entertainment to cope during wartime, and it involves a major global game franchise. However, it appears more like a feature story than a broad geopolitical development."
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-      "summary": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
-      "link": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal",
-      "published_at": "2026-12-18T00:00:00Z",
-      "ai_summary": "Lebanon welcomed a UN resolution that sets a phased withdrawal of peacekeepers, saying it could help avoid a security vacuum, while criticizing the absence of a permanent ceasefire agreement from Israel.",
-      "importance": 60,
-      "why": "This is a notable diplomatic and security development involving Lebanon, the UN, and Israel, but it appears to be a cautious procedural step rather than a major breakthrough or immediate crisis."
+      "title": "Amid the rubble, Gaza\u2019s \u2018red gold\u2019 strawberries grow again",
+      "summary": "Hashem Khudair\u2019s modest strawberry farm seeks to revive Gaza\u2019s agricultural spirit after years of destruction from war.",
+      "link": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again",
+      "published_at": "2026-12-19T00:00:00Z",
+      "ai_summary": "The piece highlights Hashem Khudair\u2019s small strawberry farm in Gaza as a symbol of agricultural recovery and resilience after repeated wartime destruction.",
+      "importance": 53,
+      "why": "It is a human-interest story with local significance and symbolic value for Gaza\u2019s recovery, but it does not appear to be a major geopolitical or policy-breaking development."
     }
   ],
   "deep_analysis": [
-    {
-      "source": "Middle East Eye",
-      "title": "Israel detains elderly woman returning to Gaza and denies her cancer treatment",
-      "summary": "Amal Rifi, 60, has been held without charge or medical treatment for two months after Israeli forces detained her en route to Gaza to spend her final months with family",
-      "link": "https://www.middleeasteye.net/news/israel-detains-elderly-woman-returning-gaza-and-denies-her-cancer-treatment",
-      "published_at": "2026-12-18T14:14:00Z",
-      "ai_summary": "Amal Rifi, a 60-year-old woman, has reportedly been detained by Israeli forces for two months without charge or medical treatment while attempting to return to Gaza to spend her remaining time with family, despite needing cancer treatment.",
-      "importance": 89,
-      "why": "This involves alleged detention without charge and denial of medical care to a seriously ill civilian, raising urgent human rights and humanitarian concerns."
-    },
     {
       "source": "Jadaliyya",
       "title": "Who Gets to Watch Women Play? The Contradictory Politics of Women\u2019s Football in Iran",
       "summary": "On October 18, 2026, Iran's Football League Organization announced that men would no longer be permitted to attend women's football matches. The prohibition extended beyond spectators to journalists, photographers, camera operators, and...",
       "link": "https://www.jadaliyya.com/Details/49235/Who-Gets-to-Watch-Women-Play-The-Contradictory-Politics-of-Women%E2%80%99s-Football-in-Iran",
       "published_at": null,
-      "ai_summary": "Iran announced that men would no longer be allowed to attend women\u2019s football matches, extending the ban to media workers as well. The text frames this as part of the contradictory politics surrounding women\u2019s football in Iran.",
-      "importance": 78,
-      "why": "This is a significant policy development about gender segregation, women\u2019s sports access, and press freedom in Iran, with broader implications for public participation and state control."
+      "ai_summary": "The text describes Iran\u2019s 2026 ban on men attending women\u2019s football matches and frames it as part of the contradictory politics surrounding women\u2019s football in Iran.",
+      "importance": 92,
+      "why": "It concerns a significant policy change affecting gender access, media coverage, and public visibility of women\u2019s sport in Iran, with broader implications for rights and social politics."
     },
     {
-      "source": "Jadaliyya",
-      "title": "Refusing Coerced Complicity: New Divestment Campaigns Target Retirement Funds",
-      "summary": "The student movement of solidarity with Palestine that exploded on US campuses in 2023 has had unpredictable and at times astonishing results. It transformed US electoral politics and helped turn US public opinion on Israel and Palestine...",
-      "link": "https://www.jadaliyya.com/Details/49244/Refusing-Coerced-Complicity-New-Divestment-Campaigns-Target-Retirement-Funds",
-      "published_at": null,
-      "ai_summary": "The article discusses how the 2023 US campus solidarity movement for Palestine led to broader political effects, including new divestment efforts now targeting retirement funds and pension systems as a way to pressure institutions seen as complicit in the conflict.",
-      "importance": 78,
-      "why": "It appears to connect a major student-led movement to a new, potentially significant divestment strategy affecting large financial institutions and retirement assets, suggesting broader political and economic consequences beyond campuses."
+      "source": "Middle East Eye",
+      "title": "Israel\u2019s 'government of change' is a grand illusion. Its job is to rebrand genocide",
+      "summary": "The idea that Eisenkot is ushering in any kind of meaningful change - or that the Israeli Jewish public has seen the error of its genocidal ways - is utterly delusional",
+      "link": "https://www.middleeasteye.net/opinion/israel-government-change-grand-illusion-rebrand-genocide",
+      "published_at": "2026-12-16T15:58:00Z",
+      "ai_summary": "The text argues that Israel\u2019s so-called \u201cgovernment of change\u201d is not genuine reform, but a rebranding effort that masks ongoing genocide, and that claims of meaningful political or public change in Israel are delusional.",
+      "importance": 89,
+      "why": "It is a highly polemical political opinion piece making a strong claim about Israeli politics and Gaza/Palestine. The topic is consequential and contentious, but the actual content provided is very brief and mainly expresses an argument rather than new factual information."
     },
     {
       "source": "Jadaliyya",
@@ -243,20 +212,19 @@
       "summary": "Organized by\u00a0DC, Maryland, & Virginia Faculty for Academic Freedom and Gaza in Conrtext Collaborative Project; Cosponsored by MESA Task Force on Civil and Human Rights,\u00a0MESA's Committee on Academic Freedom,\u00a0Faculty for Justice in Palestine...",
       "link": "https://www.jadaliyya.com/Details/49232/In-Defense-of-Academic-Freedom-The-Circus-of-Academic-Complicity-with-Nimer-Sultany,-Part-4-3-December",
       "published_at": null,
-      "ai_summary": "Event announcement for a talk/discussion on academic freedom and academic complicity with Nimer Sultany, organized by faculty groups and cosponsored by academic associations.",
-      "importance": 68,
-      "why": "It concerns academic freedom, civil rights, and Gaza-related advocacy, involving organized scholarly groups and a named speaker, but it appears to be a promotional event rather than a substantive policy or breaking news item."
+      "ai_summary": "Event announcement for a talk on academic freedom featuring Nimer Sultany, organized by regional faculty groups and cosponsored by MESA-related committees.",
+      "importance": 48,
+      "why": "It appears to be a professional or academic event notice, relevant to academic freedom and Palestine-related advocacy, but not broadly consequential news."
     },
     {
-      "source": "Carnegie ME",
-      "title": "Hezbollah\u2019s Position is Eroding",
-      "summary": "The party\u2019s protests against the government\u2019s decision on its confiscated explosives are exposing its numerous vulnerabilities.",
-      "link": "https://carnegieendowment.org/middle-east/diwan/2026/12/hezbollahs-position-is-increasingly-untenable",
-      "date": "Dec 3, 2026",
+      "source": "Jadaliyya",
+      "title": "Zaynab El Bernoussi, Adriana Mar\u00eda Garriga-L\u00f3pez, Giuliano Martiniello, and Bashir Saade, International Political Economy of the Global South: Perspectives from Africa, Asia, Latin America, and the Middle East (New Texts Out Now)",
+      "summary": "Zaynab El Bernoussi, Adriana Mar\u00eda Garriga-L\u00f3pez, Giuliano Martiniello, and Bashir Saade,\u00a0International Political Economy of the Global South: Perspectives from Africa, Asia, Latin America, and the Middle East\u00a0(Routledge, 2025). Jadaliyya...",
+      "link": "https://www.jadaliyya.com/Details/48205/Zaynab-El-Bernoussi,-Adriana-Mar%C3%ADa-Garriga-L%C3%B3pez,-Giuliano-Martiniello,-and-Bashir-Saade,-International-Political-Economy-of-the-Global-South-Perspectives-from-Africa,-Asia,-Latin-America,-and-the-Middle-East-New-Texts-Out-Now",
       "published_at": null,
-      "ai_summary": "Hezbollah\u2019s protests over the government\u2019s handling of its confiscated explosives are revealing and worsening the party\u2019s vulnerabilities.",
-      "importance": 73,
-      "why": "The text points to a significant political development involving Hezbollah and suggests weakening leverage or exposed weaknesses, which can affect security and regional stability."
+      "ai_summary": "Announcement of a new Routledge book, *International Political Economy of the Global South: Perspectives from Africa, Asia, Latin America, and the Middle East*, by Zaynab El Bernoussi, Adriana Mar\u00eda Garriga-L\u00f3pez, Giuliano Martiniello, and Bashir Saade.",
+      "importance": 40,
+      "why": "This is a publication announcement for an academic book, likely relevant to scholars of international political economy, Global South studies, and regional political economy, but it is not a major breaking news item."
     },
     {
       "source": "War on the Rocks",
@@ -264,19 +232,19 @@
       "summary": "In October 2025, Noel Williams wrote &#8220;Two Dangerous Assumptions in U.S. Defense Planning and How to Fix Them,&#8221; where he argued that U.S. military planners have not tested whether they could actually move, sustain, and reinforce...",
       "link": "https://warontherocks.com/stretched-thin-iran-readiness-and-the-first-island-chain/",
       "published_at": "2026-12-15T18:30:31Z",
-      "ai_summary": "The piece argues that U.S. defense planners may be making dangerous assumptions about their ability to deploy, sustain, and reinforce forces in a future conflict\u2014especially in the Indo-Pacific and against a peer adversary like China\u2014and uses broader global commitments, including Iran-related pressures, to question U.S. military readiness and posture.",
-      "importance": 76,
-      "why": "It appears to address high-level U.S. defense strategy, force readiness, and deterrence in the first island chain, which are major national security issues. The topic is especially important because it challenges assumptions that shape war planning, resource allocation, and alliance credibility."
+      "ai_summary": "The article argues that U.S. defense planners may be assuming they can rapidly move, sustain, and reinforce forces in a major conflict without adequately testing those assumptions, with implications for readiness and deterrence in the first island chain and other theaters.",
+      "importance": 80,
+      "why": "It addresses a serious defense-planning gap with direct relevance to U.S. military readiness, crisis response, and potential great-power conflict scenarios, making it strategically important."
     },
     {
       "source": "Responsible Statecraft",
-      "title": "Defying voters, Congress fails to block Iran war funding",
-      "summary": "The Senate voted overwhelmingly to advance the House-passed, short-term government spending bill hours before funding was due to expire. The continuing resolution did not include any language to restrict or remove funding for the Iran war....",
-      "link": "https://responsiblestatecraft.org/senate-iran-war-funding/",
-      "published_at": "2026-12-11T22:36:55Z",
-      "ai_summary": "Congress advanced a short-term spending bill without blocking Iran war funding, despite calls from voters and critics to do so.",
+      "title": "Lebanon on the verge of a Shia revolt over Hezbollah arrests",
+      "summary": "Tensions continue to rise in Lebanon following the government\u2019s decision to refer a Hezbollah arms shipment case to the Lebanese Judicial Council, the country\u2019s highest security court. Supporters of the Lebanese Shiite group have staged...",
+      "link": "https://responsiblestatecraft.org/lebanon-protests-hezbollah/",
+      "published_at": "2026-12-15T05:05:02Z",
+      "ai_summary": "Lebanon is facing rising tensions after the government sent a Hezbollah arms shipment case to the Lebanese Judicial Council, prompting protests and fears of unrest among Hezbollah supporters.",
       "importance": 76,
-      "why": "This is a significant federal budget and foreign policy development: Congress chose to keep government funding moving while leaving Iran war funding intact. It reflects legislative priorities and has implications for war authorization, spending, and public opposition."
+      "why": "It involves Hezbollah, Lebanon\u2019s fragile internal security, and the risk of sectarian escalation or wider instability."
     }
   ]
 }
