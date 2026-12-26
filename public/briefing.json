@@ -1,66 +1,26 @@
 {
-  "generated_at": "2026-12-25T19:09:54.686246Z",
-  "top_story": "A bomb in the trunk of a taxi killed three people in Damascus\u2019s Mazzeh neighborhood on December 24. In Gaza, generator failures halted oxygen production at the territory\u2019s only paediatric hospital, putting newborns and critically ill children in immediate danger. On December 25, Israel disclosed that its military likely killed captive soldier Sergeant Tamir Nimrodi during the October 9, 2023 bombardment of Gaza. The finding highlights the risks Israeli airstrikes posed to captives, while the continuing siege threatens children\u2019s survival by blocking supplies needed to maintain hospital equipment.",
+  "generated_at": "2026-12-26T03:59:16.046214Z",
+  "top_story": "Israeli forces struck homes near Gaza City\u2019s Holy Family Church on Christmas Eve and destroyed a nearby residential building on Christmas Day as Christian worshippers gathered. Israeli attacks killed more than 40 Palestinians across Gaza over the past week as the blockade and harsh winter conditions deepened civilian hardship. For Palestinian widows coping with the trauma of surviving earlier strikes, the continued bombardment makes it harder to shelter and support their children. The destruction of housing during winter leaves families with fewer ways to withstand each successive attack.",
   "top_developments": [
     {
       "source": "Al Monitor",
-      "title": "Yemen's Houthis seize key peak overlooking besieged city",
-      "summary": "Yemen's Iran-backed Houthis have captured a strategic peak overlooking Taiz, seizing a key advantage in their long-running siege of the city and raising fresh humanitarian concerns for its residents. Since October, the Iran-backed group...",
-      "link": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-seize-key-peak-overlooking-besieged-city",
-      "published_at": "2026-12-24T16:30:24Z",
-      "ai_summary": "Yemen\u2019s Iran-backed Houthis captured a strategic peak overlooking the besieged city of Taiz, gaining a tactical advantage and prompting renewed humanitarian concerns.",
-      "importance": 85,
-      "why": "This is a significant development in Yemen\u2019s civil war because it affects control over a besieged city, has military and strategic implications, and could worsen conditions for civilians."
+      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+      "summary": "Dec 25 (Reuters) - Iran's most powerful militia ally in Iraq said on Friday it attacked a US base in Kuwait on Thursday, shortly after Kuwait's foreign ministry said drone attacks on the Gulf state had been launched from Iraqi territory by...",
+      "link": "https://www.al-monitor.com/originals/2026/12/iran-backed-iraq-militia-says-it-attacked-us-base-kuwait",
+      "published_at": "2026-12-25T20:46:27Z",
+      "ai_summary": "An Iran-backed Iraqi militia claimed it carried out a drone attack on a U.S. base in Kuwait, following Kuwait\u2019s report that attacks on its territory were launched from Iraq.",
+      "importance": 82,
+      "why": "This involves a regional military escalation affecting U.S. forces and Gulf security, with potential to widen tensions between Iran-backed groups and U.S.-aligned states."
     },
     {
       "source": "Middle East Eye",
-      "title": "Gaza newborns at 'imminent risk' after generators fail at sole paediatric hospital",
-      "summary": "Shutdown of the generator at al-Rantisi Medical Centre has halted oxygen production, with infants and critically ill children at risk amid Israeli siege blocking entry of maintenance supplies",
-      "link": "https://www.middleeasteye.net/news/gaza-sole-functioning-paediatric-hospital-leaves-children-imminent-risk",
-      "published_at": "2026-12-24T12:32:00Z",
-      "ai_summary": "Generators failed at Gaza\u2019s sole paediatric hospital, stopping oxygen production and putting newborns and critically ill children at imminent risk amid a siege blocking maintenance supplies.",
-      "importance": 101,
-      "why": "This is a severe, urgent humanitarian and medical crisis affecting infants and critically ill children, with immediate risk to life due to loss of oxygen at the only paediatric hospital and restricted access to repairs."
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Israel finds its military most likely killed captive soldier in Gaza",
-      "summary": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
-      "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza",
-      "published_at": "2026-12-25T00:00:00Z",
-      "ai_summary": "The report says Israel concluded its military likely killed captive soldier Sergeant Tamir Nimrodi in Gaza during bombing on October 9, 2023.",
-      "importance": 88,
-      "why": "It concerns a high-profile military casualty and raises serious questions about the conduct and consequences of Israeli operations in Gaza, making it politically and militarily significant."
-    },
-    {
-      "source": "Haaretz",
-      "title": "Hezbollah's Growing Isolation Opens Door for Israeli-Lebanese Security Deal",
-      "summary": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-25/ty-article/.premium/hezbollahs-growing-isolation-opens-door-for-israeli-lebanese-security-deal/000001a2-a969-d43f-a1ae-a9edfd9a0000",
-      "link": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-25/ty-article/.premium/hezbollahs-growing-isolation-opens-door-for-israeli-lebanese-security-deal/000001a2-a969-d43f-a1ae-a9edfd9a0000",
-      "published_at": "2026-12-25T00:00:00Z",
-      "ai_summary": "The article argues that Hezbollah\u2019s political and regional isolation is creating an opening for a possible Israeli-Lebanese security arrangement, though any deal would remain limited and highly sensitive.",
-      "importance": 78,
-      "why": "It concerns a potential shift in Israel-Lebanon relations and the balance of power in Lebanon, with implications for regional security, Hezbollah\u2019s influence, and possible de-escalation or escalation along the border."
-    },
-    {
-      "source": "Al Monitor",
-      "title": "Iranian consul says Iraq drone attack victims targeted for their nationality",
-      "summary": "BASRA, Iraq, Dec 23 (Reuters) - Iran's consul general in the Iraqi city of Basra said all four people killed in anattack in Iraq this week were Iranian nationals, revising an earlier statement that identified only three as Iranian, and...",
-      "link": "https://www.al-monitor.com/originals/2026/12/iranian-consul-says-iraq-drone-attack-victims-targeted-their-nationality",
-      "published_at": "2026-12-23T21:46:27Z",
-      "ai_summary": "Iran's consul general in Basra said all four victims of a drone attack in Iraq were Iranian nationals, revising an earlier count that said only three were Iranian.",
-      "importance": 75,
-      "why": "This is a cross-border security incident involving fatalities and a diplomatic clarification about the victims\u2019 nationality, which raises regional and political significance."
-    },
-    {
-      "source": "Middle East Eye",
-      "title": "Three killed after vehicle explodes in Syrian capital Damascus",
-      "summary": "Blast in a taxi in the Mazzeh neighbourhood down to 'explosive device' in boot, according to security source",
-      "link": "https://www.middleeasteye.net/news/three-people-killed-vehicle-explodes-syria-damascus",
-      "published_at": "2026-12-24T16:10:00Z",
-      "ai_summary": "A taxi exploded in Damascus\u2019s Mazzeh neighborhood, killing three people; security sources said the blast was caused by an explosive device in the boot/trunk.",
-      "importance": 89,
-      "why": "This is a significant security incident in the Syrian capital involving fatalities and an apparent targeted explosive device, which suggests potential instability and public safety risk."
+      "title": "Israeli rabbi proposes \u2018horrific massacre\u2019 of French people to drive Islam out of France",
+      "summary": "Undercover recordings reveal Israeli rabbis discussing how to inflame racial hatred and topple the Israeli government",
+      "link": "https://www.middleeasteye.net/news/israeli-rabbi-proposes-horrific-massacre-french-people-drive-islam-out-france",
+      "published_at": "2026-12-24T11:46:00Z",
+      "ai_summary": "A report says undercover recordings captured Israeli rabbis discussing ways to inflame racial hatred and possibly destabilize the Israeli government, including a rabbi allegedly proposing a 'horrific massacre' of French people to push Islam out of France.",
+      "importance": 91,
+      "why": "The item alleges extremist, racially hateful rhetoric by religious figures and potential political destabilization. It is highly inflammatory and newsworthy due to the severity of the alleged statements and their implications for hate speech, violence, and international relations."
     },
     {
       "source": "Al Jazeera",
@@ -68,81 +28,49 @@
       "summary": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
       "link": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities",
       "published_at": "2026-12-25T00:00:00Z",
-      "ai_summary": "Palestinian widows in Gaza are struggling to support their children while coping with severe trauma after deadly Israeli attacks.",
+      "ai_summary": "Palestinian widows in Gaza are struggling to support their children while coping with the trauma of surviving deadly Israeli attacks.",
       "importance": 87,
-      "why": "The text highlights the humanitarian impact of the Gaza conflict on bereaved women and children, emphasizing trauma, displacement, and economic hardship. It is highly relevant for understanding civilian suffering and the broader social consequences of the war."
+      "why": "The headline and text describe a severe humanitarian issue affecting vulnerable civilians, highlighting both immediate survival needs and long-term psychological trauma in Gaza."
     },
     {
       "source": "Haaretz",
-      "title": "Israeli Authorities Seek Swift Indictments of Minors Over Right-Wing Riots",
-      "summary": "https://www.haaretz.com/israel-news/israel-politics/2026-12-24/ty-article/.premium/israeli-authorities-seek-swift-indictments-of-minors-over-right-wing-riots/000001a2-a7c0-dba8-a5f6-afda65b80000",
-      "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-24/ty-article/.premium/israeli-authorities-seek-swift-indictments-of-minors-over-right-wing-riots/000001a2-a7c0-dba8-a5f6-afda65b80000",
-      "published_at": "2026-12-24T00:00:00Z",
-      "ai_summary": "Israeli authorities are pushing for rapid indictments of minors involved in recent right-wing riots, signaling a tougher legal response to politically motivated violence.",
-      "importance": 74,
-      "why": "The story is important because it involves state action against youth participants in politically charged riots, which could affect public order, legal precedent, and broader tensions around right-wing extremism in Israel."
+      "title": "Hezbollah's Growing Isolation Opens Door for Israeli-Lebanese Security Deal",
+      "summary": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-25/ty-article/.premium/hezbollahs-growing-isolation-opens-door-for-israeli-lebanese-security-deal/000001a2-a969-d43f-a1ae-a9edfd9a0000",
+      "link": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-25/ty-article/.premium/hezbollahs-growing-isolation-opens-door-for-israeli-lebanese-security-deal/000001a2-a969-d43f-a1ae-a9edfd9a0000",
+      "published_at": "2026-12-25T00:00:00Z",
+      "ai_summary": "The article argues that Hezbollah\u2019s increasing regional and domestic isolation is creating a rare opening for an Israeli-Lebanese security understanding, likely centered on deconfliction and border arrangements rather than a full peace deal.",
+      "importance": 78,
+      "why": "It touches on a potentially significant shift in Lebanon-Israel dynamics and regional security, with implications for Hezbollah\u2019s power, border stability, and broader Middle East diplomacy. However, it appears to be an analysis of possibilities rather than a confirmed breakthrough, so the importance is high but not maximal."
     },
     {
       "source": "Al Monitor",
-      "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
-      "summary": "Bethlehem opened Christmas celebrations Thursday with hopes for a better future, after years of war in the Middle East discouraged tourists from the traditional birthplace of Jesus Christ. Scouts from Palestinian Christian communities...",
-      "link": "https://www.al-monitor.com/originals/2026/12/bethlehem-celebrates-christmas-hopes-post-war-turnaround",
-      "published_at": "2026-12-24T11:30:25Z",
-      "ai_summary": "Bethlehem opened Christmas celebrations with hopes that peace and a post-war recovery will revive tourism after years of conflict hurt the traditional birthplace of Jesus Christ.",
-      "importance": 65,
-      "why": "The story is timely and culturally significant, but it is primarily a local human-interest and tourism piece rather than a major geopolitical development."
+      "title": "Yemen's Houthis seize key peak overlooking besieged city",
+      "summary": "Yemen's Iran-backed Houthis have captured a strategic peak overlooking Taiz, seizing a key advantage in their long-running siege of the city and raising fresh humanitarian concerns for its residents. Since October, the Iran-backed group...",
+      "link": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-seize-key-peak-overlooking-besieged-city",
+      "published_at": "2026-12-24T16:30:24Z",
+      "ai_summary": "Yemen\u2019s Houthis captured a strategic peak overlooking the besieged city of Taiz, strengthening their position in the long-running siege and heightening humanitarian concerns.",
+      "importance": 81,
+      "why": "The event affects an already severe conflict and siege situation in a major Yemeni city, with direct implications for military control and civilian access to aid and services."
     },
     {
       "source": "Middle East Eye",
-      "title": "Netanyahu-led protests reignite Israel's dilemma: Jewish or democratic?",
-      "summary": "The violent demonstrations expose tensions between Jewish political dominance and democratic rule, leaving Eisenkot\u2019s government at a crossroads",
-      "link": "https://www.middleeasteye.net/news/netanyahu-led-protests-reignite-israels-dilemma-jewish-or-democratic",
-      "published_at": "2026-12-24T14:26:00Z",
-      "ai_summary": "The article says violent protests in Israel are reopening a core national debate about whether the state should prioritize its Jewish character or its democratic principles, and they put Eisenkot\u2019s government in a difficult position.",
-      "importance": 81,
-      "why": "It addresses a major political and constitutional tension in Israel, involving government legitimacy, identity, and public unrest."
+      "title": "Israeli bombardment in Gaza targeted area near church as Christian worshippers gathered",
+      "summary": "Bombardments continue across the Gaza Strip on Christmas Day, with a residential building near Gaza City\u2019s only Roman Catholic church destroyed",
+      "link": "https://www.middleeasteye.net/news/israel-strikes-hit-gaza-near-church-christians-mark-christmas-eve",
+      "published_at": "2026-12-25T11:57:00Z",
+      "ai_summary": "Israeli bombardment in Gaza continued on Christmas Day, destroying a residential building near Gaza City\u2019s only Roman Catholic church while Christian worshippers were gathered nearby.",
+      "importance": 89,
+      "why": "This is a conflict update with immediate humanitarian and symbolic significance, involving an attack near a church during Christmas and indicating ongoing bombardment in Gaza."
     },
     {
       "source": "Al Jazeera",
-      "title": "Air attack kills two at Yemen fuel port",
-      "summary": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
-      "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "summary": "Iran\u2019s spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
       "published_at": "2026-12-25T00:00:00Z",
-      "ai_summary": "Air strikes at a fuel port in Yemen killed two people, while the Saudi-led coalition said it destroyed a Houthi drone aimed at Riyadh and fighting in Taiz forced thousands of families to flee.",
+      "ai_summary": "Iran has threatened US-linked AI infrastructure in the Gulf if conflict resumes, signaling a potential escalation toward targeting critical digital and technological assets.",
       "importance": 79,
-      "why": "The item reports ongoing conflict casualties, cross-border drone activity targeting Saudi Arabia, and large-scale displacement in Taiz, all of which indicate significant regional security and humanitarian impact."
-    }
-  ],
-  "regional_analysis": [
-    {
-      "source": "Al Jazeera",
-      "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-      "summary": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
-      "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian",
-      "published_at": "2026-12-25T00:00:00Z",
-      "ai_summary": "Viral photo of Israeli border police officers taking a selfie with an unconscious Palestinian woman sparks renewed scrutiny of abusive conduct and social media behavior.",
-      "importance": 79,
-      "why": "The incident involves alleged misconduct by security forces and has drawn public scrutiny because it raises concerns about abuse, dignity, and accountability in a highly sensitive conflict context."
-    },
-    {
-      "source": "Haaretz",
-      "title": "'I Look Arab. I'm Afraid to Go Out': The Terror Facing Palestinian Citizens of Israel",
-      "summary": "https://www.haaretz.com/israel-news/podcasts/2026-12-22/ty-article-podcast/.premium/i-look-arab-im-afraid-to-go-out-palestinian-citizens-of-israel-face-terror/000001a2-9d59-d3ee-a9eb-bf7d61220000",
-      "link": "https://www.haaretz.com/israel-news/podcasts/2026-12-22/ty-article-podcast/.premium/i-look-arab-im-afraid-to-go-out-palestinian-citizens-of-israel-face-terror/000001a2-9d59-d3ee-a9eb-bf7d61220000",
-      "published_at": "2026-12-22T00:00:00Z",
-      "ai_summary": "The piece examines the fear and vulnerability experienced by Palestinian citizens of Israel amid rising hostility, emphasizing how appearance and identity can make everyday life feel dangerous.",
-      "importance": 78,
-      "why": "It addresses a major human-rights and social-conflict issue, highlighting discrimination, fear, and the lived impact of political tension on a minority population."
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "\u2018We pray to stop war\u2019: Gaza\u2019s Christians mark Christmas amid uncertainty",
-      "summary": "Gaza\u2019s small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
-      "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty",
-      "published_at": "2026-12-25T00:00:00Z",
-      "ai_summary": "Gaza\u2019s Christian community held Christmas prayers at Holy Family Church, seeking normalcy amid ongoing Israeli attacks and uncertainty.",
-      "importance": 75,
-      "why": "The story highlights how a tiny religious minority is observing a major holiday during active conflict, underscoring the humanitarian and emotional toll of the war, though it is primarily a local human-interest piece."
+      "why": "This matters because it raises the stakes beyond conventional military confrontation to include AI and digital infrastructure, which are strategically important, economically valuable, and potentially vulnerable across the region."
     },
     {
       "source": "Haaretz",
@@ -150,9 +78,71 @@
       "summary": "https://www.haaretz.com/israel-news/israel-politics/2026-12-24/ty-article/.premium/ahmad-tibi-becomes-first-arab-mk-to-chair-knesset-health-committee/000001a2-a927-dba8-a5f6-adff0ee30000",
       "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-24/ty-article/.premium/ahmad-tibi-becomes-first-arab-mk-to-chair-knesset-health-committee/000001a2-a927-dba8-a5f6-adff0ee30000",
       "published_at": "2026-12-24T00:00:00Z",
-      "ai_summary": "Ahmad Tibi became the first Arab MK to chair the Knesset Health Committee, marking a notable political milestone in the Israeli parliament.",
+      "ai_summary": "Ahmad Tibi became the first Arab member of Knesset to chair the Knesset Health Committee.",
       "importance": 72,
-      "why": "This is a significant representation and political history story: it marks the first time an Arab MK has chaired a major Knesset committee, which is symbolically important and may affect committee leadership dynamics and public debate in Israel."
+      "why": "This is a notable political milestone in Israeli parliamentary history, highlighting representation and an important committee leadership role, though it is primarily institutional rather than a major policy event."
+    },
+    {
+      "source": "Al Monitor",
+      "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
+      "summary": "Bethlehem opened Christmas celebrations Thursday with hopes for a better future, after years of war in the Middle East discouraged tourists from the traditional birthplace of Jesus Christ. Scouts from Palestinian Christian communities...",
+      "link": "https://www.al-monitor.com/originals/2026/12/bethlehem-celebrates-christmas-hopes-post-war-turnaround",
+      "published_at": "2026-12-24T11:30:25Z",
+      "ai_summary": "Bethlehem began Christmas celebrations with hopes that peace and renewed tourism will help the city recover after years of conflict discouraged visitors.",
+      "importance": 61,
+      "why": "The story is culturally significant and tied to the broader post-war recovery of Bethlehem and regional tourism, but it is not a high-stakes geopolitical or breaking development."
+    },
+    {
+      "source": "Middle East Eye",
+      "title": "Three killed after vehicle explodes in Syrian capital Damascus",
+      "summary": "Blast in a taxi in the Mazzeh neighbourhood down to 'explosive device' in boot, according to security source",
+      "link": "https://www.middleeasteye.net/news/three-people-killed-vehicle-explodes-syria-damascus",
+      "published_at": "2026-12-24T16:10:00Z",
+      "ai_summary": "Three people were killed in Damascus after a taxi exploded in the Mazzeh neighbourhood, with a security source saying an explosive device in the boot caused the blast.",
+      "importance": 85,
+      "why": "The incident involves multiple fatalities in Syria\u2019s capital, indicating a serious security event with potential implications for public safety and regional instability."
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+      "summary": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+      "published_at": "2026-12-25T00:00:00Z",
+      "ai_summary": "Air strike hit the Ras Isa fuel port in Yemen, with Houthi media reporting two deaths, while thousands of families are fleeing fighting in southwestern Yemen as Houthis claim gains in Taiz.",
+      "importance": 79,
+      "why": "The item reports a significant military strike on critical fuel infrastructure amid an active conflict, with casualties and large-scale civilian displacement. It also indicates shifting battlefield dynamics in Taiz, making it relevant for regional security and humanitarian impact."
+    }
+  ],
+  "regional_analysis": [
+    {
+      "source": "Haaretz",
+      "title": "'I Look Arab. I'm Afraid to Go Out': The Terror Facing Palestinian Citizens of Israel",
+      "summary": "https://www.haaretz.com/israel-news/podcasts/2026-12-22/ty-article-podcast/.premium/i-look-arab-im-afraid-to-go-out-palestinian-citizens-of-israel-face-terror/000001a2-9d59-d3ee-a9eb-bf7d61220000",
+      "link": "https://www.haaretz.com/israel-news/podcasts/2026-12-22/ty-article-podcast/.premium/i-look-arab-im-afraid-to-go-out-palestinian-citizens-of-israel-face-terror/000001a2-9d59-d3ee-a9eb-bf7d61220000",
+      "published_at": "2026-12-22T00:00:00Z",
+      "ai_summary": "The piece examines the fear and intimidation Palestinian citizens of Israel face, especially amid heightened hostility, and how being visibly Arab can make everyday public life feel dangerous.",
+      "importance": 83,
+      "why": "It addresses a significant civil-rights and social-violence issue affecting a minority population, with implications for safety, discrimination, and broader Israeli-Palestinian tensions."
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "\u2018We pray to stop war\u2019: Gaza\u2019s Christians mark Christmas amid uncertainty",
+      "summary": "Gaza\u2019s small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty",
+      "published_at": "2026-12-25T00:00:00Z",
+      "ai_summary": "Gaza\u2019s Christian community gathered at Holy Family Church to pray and mark Christmas amid ongoing Israeli attacks and deep uncertainty, hoping for peace and a return to normal life.",
+      "importance": 79,
+      "why": "The story highlights the human and religious impact of the Gaza conflict on a tiny minority community during Christmas, underscoring civilian suffering, interfaith significance, and the broader humanitarian crisis."
+    },
+    {
+      "source": "Haaretz",
+      "title": "World Central Kitchen's Founder on Needing Israel's Help to Aid Gaza",
+      "summary": "https://www.haaretz.com/gaza/2026-12-25/ty-article-magazine/.premium/world-central-kitchens-founder-on-needing-israels-help-to-aid-gaza/000001a2-a862-da91-afeb-e8ffba090000",
+      "link": "https://www.haaretz.com/gaza/2026-12-25/ty-article-magazine/.premium/world-central-kitchens-founder-on-needing-israels-help-to-aid-gaza/000001a2-a862-da91-afeb-e8ffba090000",
+      "published_at": "2026-12-25T00:00:00Z",
+      "ai_summary": "The article discusses World Central Kitchen founder Jos\u00e9 Andr\u00e9s explaining why humanitarian aid to Gaza often depends on coordination with Israel, highlighting the practical challenges of getting food and supplies into the territory amid the war and restrictions. It frames the need for Israeli cooperation as a logistical reality rather than a political endorsement.",
+      "importance": 72,
+      "why": "This is a significant humanitarian and geopolitical topic because it concerns access to aid for Gaza during a major conflict. It may influence public understanding of how relief operations work and the role of Israeli approval in humanitarian deliveries."
     },
     {
       "source": "Al Monitor",
@@ -160,31 +150,21 @@
       "summary": "Iraqis are returning to inspect what remains of their homes in Al-Awjah, birthplace of executed ruler Saddam Hussein and now a virtual ghost town, hoping to move back after 12 years of displacement. The exodus began after the US-led...",
       "link": "https://www.al-monitor.com/originals/2026/12/iraqis-return-deserted-saddam-hometown-after-years-away",
       "published_at": "2026-12-25T12:30:29Z",
-      "ai_summary": "Iraqis are returning to Al-Awjah, Saddam Hussein\u2019s birthplace, to see whether they can move back after 12 years of displacement, as the once-populated town remains largely deserted.",
-      "importance": 61,
-      "why": "The story is notable because it reflects postwar displacement, return migration, and the lingering effects of conflict on Iraqi communities, though it is primarily a local human-interest report rather than a major breaking development."
+      "ai_summary": "Iraqis displaced for years are returning to Al-Awjah, Saddam Hussein\u2019s birthplace, to see what remains of their homes and consider moving back to the now largely deserted town after the long period of conflict and displacement.",
+      "importance": 58,
+      "why": "This is a human-interest and post-conflict recovery story about displacement, return, and conditions in a symbolic Iraqi town linked to Saddam Hussein. It is relevant regionally and historically, but not likely to have major immediate global impact."
     }
   ],
   "deep_analysis": [
     {
       "source": "Middle East Eye",
-      "title": "Israel\u2019s 'government of change' is a grand illusion. Its job is to rebrand genocide",
-      "summary": "The idea that Eisenkot is ushering in any kind of meaningful change - or that the Israeli Jewish public has seen the error of its genocidal ways - is utterly delusional",
-      "link": "https://www.middleeasteye.net/opinion/israel-government-change-grand-illusion-rebrand-genocide",
-      "published_at": "2026-12-16T15:58:00Z",
-      "ai_summary": "The piece argues that Israel\u2019s so-called \u201cgovernment of change\u201d is merely a rebranding effort that does not represent real political or moral change, especially regarding Gaza and Palestinians.",
-      "importance": 87,
-      "why": "It comments on Israeli politics and the framing of the government as a reformist break, but the claim is strongly editorial and opinionated rather than reporting new factual developments."
-    },
-    {
-      "source": "Middle East Eye",
-      "title": "In Gaza, time is measured differently: Before or after the genocide",
-      "summary": "Despite Israel's erasure of all the familiar features of our homeland, this new chapter will be defined by our desire to reclaim it",
-      "link": "https://www.middleeasteye.net/opinion/gaza-time-measured-differently-or-after-genocide",
-      "published_at": "2026-12-15T12:32:00Z",
-      "ai_summary": "An opinion piece reflecting on how the Gaza genocide has altered Palestinians\u2019 sense of time and identity, framing life as before or after the destruction and expressing a resolve to reclaim the homeland.",
+      "title": "Israel elections: Netanyahu's defeat was no rejection of the Gaza genocide",
+      "summary": "The former prime minister's bloc won more votes than in 2022, yet the unprecedented mobilisation of Palestinian citizens of Israel proved decisive in his removal",
+      "link": "https://www.middleeasteye.net/opinion/israel-elections-netanyahu-bloc-votes-palestinian-citizens-eisenkot-genocide",
+      "published_at": "2026-12-21T15:48:00Z",
+      "ai_summary": "The article argues that Netanyahu\u2019s removal in the latest Israeli elections should not be read as a rejection of the Gaza genocide, since his bloc actually gained more votes than in 2022; instead, the decisive factor was the unprecedented mobilisation of Palestinian citizens of Israel.",
       "importance": 86,
-      "why": "The title and text indicate a highly significant political and humanitarian commentary about Gaza, memory, and Palestinian identity during genocide, which is of major public and historical importance."
+      "why": "It addresses a major political event in Israel and frames the election outcome in relation to the Gaza war and Palestinian political participation, making it highly relevant to regional politics and current affairs."
     },
     {
       "source": "Jadaliyya",
@@ -192,9 +172,19 @@
       "summary": "On October 18, 2026, Iran's Football League Organization announced that men would no longer be permitted to attend women's football matches. The prohibition extended beyond spectators to journalists, photographers, camera operators, and...",
       "link": "https://www.jadaliyya.com/Details/49235/Who-Gets-to-Watch-Women-Play-The-Contradictory-Politics-of-Women%E2%80%99s-Football-in-Iran",
       "published_at": null,
-      "ai_summary": "Iran\u2019s Football League Organization announced that men are no longer allowed to attend women\u2019s football matches, extending the ban to media and production staff, in a move reflecting the contradictory and politically charged treatment of women\u2019s football in Iran.",
+      "ai_summary": "Iran\u2019s Football League Organization announced that men can no longer attend women\u2019s football matches, extending the ban to media workers such as journalists, photographers, and camera operators, highlighting the contradictory politics surrounding women\u2019s football in Iran.",
       "importance": 84,
-      "why": "This is a significant policy decision affecting gender access, sports coverage, and women\u2019s visibility in public life in Iran. It also signals broader political and social tensions around women\u2019s rights and participation in sport."
+      "why": "This is important because it reflects a significant policy change affecting gender access, press freedom, and the visibility of women\u2019s sports in Iran. It also speaks to broader social and political debates about women\u2019s participation in public life."
+    },
+    {
+      "source": "Jadaliyya",
+      "title": "In Defense of Academic Freedom: The Circus of Academic Complicity with Nimer Sultany, Part 4 (3 December)",
+      "summary": "Organized by\u00a0DC, Maryland, & Virginia Faculty for Academic Freedom and Gaza in Conrtext Collaborative Project; Cosponsored by MESA Task Force on Civil and Human Rights,\u00a0MESA's Committee on Academic Freedom,\u00a0Faculty for Justice in Palestine...",
+      "link": "https://www.jadaliyya.com/Details/49232/In-Defense-of-Academic-Freedom-The-Circus-of-Academic-Complicity-with-Nimer-Sultany,-Part-4-3-December",
+      "published_at": null,
+      "ai_summary": "Announcement for a December 3 event on academic freedom featuring Nimer Sultany, organized by regional faculty groups and co-sponsored by academic freedom and justice organizations.",
+      "importance": 61,
+      "why": "It appears to be an event notice about academic freedom and Gaza-related advocacy, likely relevant to faculty, students, and academic rights discussions, but it is mainly informational rather than urgent or broadly impactful."
     },
     {
       "source": "Jadaliyya",
@@ -202,19 +192,9 @@
       "summary": "Mansoor Moaddel,\u00a0Cracks in Tradition: Liberal Trends in the Middle East\u00a0(Columbia University Press, 2026).\u00a0 Jadaliyya (J): What made you write this book? Mansoor Moaddel (MM):\u00a0An important impetus for writing this book was the theme of...",
       "link": "https://www.jadaliyya.com/Details/49268/Mansoor-Moaddel,-Cracks-in-Tradition-Liberal-Trends-in-the-Middle-East-New-Texts-Out-Now",
       "published_at": null,
-      "ai_summary": "An interview excerpt about Mansoor Moaddel's 2026 book on liberal trends in the Middle East and the motivations behind writing it.",
-      "importance": 48,
-      "why": "It is a scholarly book announcement/interview about political and social change in the Middle East, which may be relevant to researchers or readers interested in the topic, but the excerpt is brief and not broadly newsworthy on its own."
-    },
-    {
-      "source": "Jadaliyya",
-      "title": "In Defense of Academic Freedom: The Circus of Academic Complicity, Part 5 with Michelle Hartman (22 December)",
-      "summary": "Organized by\u00a0DC, Maryland, & Virginia Faculty for Academic Freedom and Gaza in Conrtext Collaborative Project; Cosponsored by MESA Task Force on Civil and Human Rights,\u00a0MESA's Committee on Academic Freedom,\u00a0Faculty for Justice in Palestine...",
-      "link": "https://www.jadaliyya.com/Details/49270/In-Defense-of-Academic-Freedom-The-Circus-of-Academic-Complicity,-Part-5-with-Michelle-Hartman-22-December",
-      "published_at": null,
-      "ai_summary": "Event announcement for an academic freedom discussion with Michelle Hartman, organized by faculty and justice-oriented academic groups.",
-      "importance": 47,
-      "why": "The text appears to be a promotional listing for a specific academic event rather than a major news item. It is relevant to academic freedom and Gaza-related advocacy, but the excerpt is short and does not indicate broader significance beyond the event itself."
+      "ai_summary": "Interview announcing Mansoor Moaddel\u2019s new book, \"Cracks in Tradition: Liberal Trends in the Middle East,\" and introducing its motivation and theme of emerging liberal change in the region.",
+      "importance": 40,
+      "why": "This is a book announcement/interview about a scholarly work on Middle Eastern political and social change. It is relevant for academic and regional studies audiences, but the excerpt is brief and primarily promotional rather than presenting major new findings or immediate events."
     },
     {
       "source": "Carnegie ME",
@@ -223,9 +203,9 @@
       "link": "https://carnegieendowment.org/middle-east/diwan/2026/12/when-connectivity-isnt-prosperity",
       "date": "Dec 18, 2026",
       "published_at": null,
-      "ai_summary": "Cross-border trade is increasing in Jordan\u2019s borderlands with Syria, but local communities are not seeing the economic benefits.",
-      "importance": 63,
-      "why": "The item highlights a regional development and trade issue with policy relevance: infrastructure and connectivity are not translating into local prosperity. It matters for understanding border economies, inequality, and the limits of trade-led growth in conflict-affected areas."
+      "ai_summary": "Cross-border trade is increasing in Jordan\u2019s borderlands with Syria, but local communities are not seeing the economic gains.",
+      "importance": 73,
+      "why": "The item highlights a regional economic and social disparity: rising trade does not necessarily translate into local prosperity. It is important because it signals uneven development, potential policy failure, and possible social tensions in a strategically sensitive border area."
     },
     {
       "source": "Carnegie ME",
@@ -234,9 +214,9 @@
       "link": "https://carnegieendowment.org/middle-east/diwan/2026/12/who-won-or-lost-israels-election",
       "date": "Dec 14, 2026",
       "published_at": null,
-      "ai_summary": "Gadi Eisenkot\u2019s return signals a comeback for Israel\u2019s state elite, but Benjamin Netanyahu\u2019s populist politics may still remain influential.",
+      "ai_summary": "Gadi Eisenkot\u2019s return suggests the Israeli state elite has regained influence, but Benjamin Netanyahu\u2019s populist appeal may still remain politically potent.",
       "importance": 63,
-      "why": "The title and text suggest a meaningful political shift in Israel, contrasting elite restoration with the possible persistence of Netanyahu\u2019s populism. It is relevant for understanding domestic Israeli politics and leadership dynamics, though it is not a direct policy or crisis update."
+      "why": "The title points to a politically significant development in Israel involving major figures and possible shifts in power, but the text is brief and more interpretive than factual, so it is moderately important rather than critical."
     },
     {
       "source": "Responsible Statecraft",
@@ -244,19 +224,9 @@
       "summary": "When Democrats take control of Congress in January, their ability to affect foreign policy will face a major test, particularly in priority areas of ending the Iran war, preventing President Donald Trump from starting new wars in Cuba and...",
       "link": "https://responsiblestatecraft.org/shrinking-us-bases-abroad/",
       "published_at": "2026-12-24T05:05:02Z",
-      "ai_summary": "Article on how a newly Democratic Congress could reassert control over U.S. foreign policy, including reducing overseas military bases and limiting the president\u2019s ability to start new wars.",
+      "ai_summary": "Article about how a new Democratic-controlled Congress could curb U.S. imperial foreign policy by limiting military bases, preventing new wars, and reasserting congressional war powers.",
       "importance": 76,
-      "why": "It concerns U.S. foreign policy, congressional war powers, and military basing\u2014highly relevant political issues with significant strategic implications."
-    },
-    {
-      "source": "Drop Site News",
-      "title": "Israel Ramps Up Targeted Killings of Palestinian Police in Gaza",
-      "summary": "Israel&#8217;s targeting of police in Gaza is imposing &#8220;a social and security reality that makes continued life in the Gaza Strip impossible,&#8221; the Palestinian Center for Human Rights said.",
-      "link": "https://www.dropsitenews.com/p/gaza-police-interior-ministry-israel-killings-security-hamas",
-      "published_at": "2026-12-16T19:30:59Z",
-      "ai_summary": "Israel is intensifying targeted killings of Palestinian police in Gaza, which a human rights group says is making normal life in the territory impossible.",
-      "importance": 84,
-      "why": "It describes a significant escalation in violence and its broader impact on civilian life and security in Gaza."
+      "why": "It concerns major U.S. foreign policy and war powers, including Congress\u2019s role in restraining military action and overseas bases, which has significant geopolitical and domestic implications."
     },
     {
       "source": "Drop Site News",
@@ -264,9 +234,19 @@
       "summary": "As an official in the UAE&#8217;s foreign ministry, Nusseibeh helped arrange for Jeffrey Epstein to attend a private event in the Abu Dhabi desert, according to emails released by the Department of Justice.",
       "link": "https://www.dropsitenews.com/p/lana-nusseibeh-jeffrey-epstein-united-nations-uae",
       "published_at": "2026-12-16T14:49:21Z",
-      "ai_summary": "Lana Nusseibeh, a candidate for a top UN job, reportedly helped arrange Jeffrey Epstein\u2019s attendance at a private event in the Abu Dhabi desert while serving in the UAE foreign ministry, according to DOJ-released emails.",
+      "ai_summary": "Reports say Lana Nusseibeh, while serving in the UAE foreign ministry, helped arrange Jeffrey Epstein\u2019s attendance at a private Abu Dhabi desert event, based on DOJ-released emails.",
       "importance": 82,
-      "why": "The story involves a high-profile diplomatic candidate, alleged assistance to Jeffrey Epstein, and newly released Justice Department emails, making it politically and reputationally significant."
+      "why": "The item involves a high-profile UN job candidate and allegations tied to Jeffrey Epstein, a globally significant scandal. It could affect perceptions of the candidate\u2019s suitability and has diplomatic/ethical implications."
+    },
+    {
+      "source": "Drop Site News",
+      "title": "Israel Ramps Up Targeted Killings of Palestinian Police in Gaza",
+      "summary": "Israel&#8217;s targeting of police in Gaza is imposing &#8220;a social and security reality that makes continued life in the Gaza Strip impossible,&#8221; the Palestinian Center for Human Rights said.",
+      "link": "https://www.dropsitenews.com/p/gaza-police-interior-ministry-israel-killings-security-hamas",
+      "published_at": "2026-12-16T19:30:59Z",
+      "ai_summary": "Israel is increasingly targeting Palestinian police in Gaza, which the Palestinian Center for Human Rights says is creating conditions that make life in the enclave impossible.",
+      "importance": 78,
+      "why": "This is a significant development in the Gaza conflict because it suggests an escalation in targeting beyond combatants and has major implications for security, governance, and civilian life."
     }
   ]
 }
