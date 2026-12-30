@@ -1,96 +1,56 @@
 {
-  "generated_at": "2026-12-30T04:22:36.604530Z",
-  "top_story": "Israeli strikes hit homes near Gaza\u2019s Holy Family Church on Christmas Eve as the blockade left families exposed to winter cold. On December 28, Iran condemned the US attack on Cuba as aggression, and South Africa urged urgent UN intervention. Israel is now set to join UNICEF\u2019s Executive Board despite allegations that its forces killed more than 20,000 children. With the Israeli military still on the UN\u2019s list of perpetrators of grave violations against children, the appointment risks undermining confidence in the UN\u2019s ability to uphold its own child protection standards.",
+  "generated_at": "2026-12-30T20:01:03.394698Z",
+  "top_story": "By December 28, Gaza\u2019s recorded death toll since October 7, 2023, had surpassed 75,000. A year into the ceasefire, Israeli bombing continues to kill and displace Palestinians, while Israel\u2019s blockade impedes recovery. Debate over former US President Joe Biden\u2019s memoir has renewed scrutiny of whether his administration used its leverage to restrain Israel\u2019s military campaign. For Gaza\u2019s residents, the ceasefire has yet to deliver lasting safety or the conditions needed to rebuild.",
   "top_developments": [
     {
       "source": "Al Monitor",
-      "title": "Exclusive-Trump was briefed on Israeli intelligence asserting a Cuba drone threat,\u00a0sources say",
-      "summary": "By Erin Banco and Gram SlatteryDec 29 (Reuters) - US President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United...",
-      "link": "https://www.al-monitor.com/originals/2026/12/exclusive-trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat",
-      "published_at": "2026-12-29T21:46:27Z",
-      "ai_summary": "Reuters reports that Trump was briefed by Israeli intelligence on claims that Iran had supplied drones to Cuba, potentially for attacks against the United States.",
-      "importance": 75,
-      "why": "This concerns alleged foreign military support near the U.S., U.S.-Israel intelligence sharing, and possible national security implications involving Iran, Cuba, and drone threats."
+      "title": "Israel says Hezbollah arms shipment hit in rare strike on Lebanon\u2019s Tripoli",
+      "summary": "An Israeli drone strike hit a Syrian-plated passenger bus in the northern city of Tripoli, with the military claiming it had targeted a Hezbollah weapons shipment from Syria.",
+      "link": "https://www.al-monitor.com/originals/2026/12/israel-says-hezbollah-arms-shipment-hit-rare-strike-lebanons-tripoli",
+      "published_at": "2026-12-30T16:07:40Z",
+      "ai_summary": "Israel said an Israeli drone strike in Tripoli, Lebanon hit a Syrian-plated passenger bus that it claimed was carrying a Hezbollah weapons shipment from Syria.",
+      "importance": 84,
+      "why": "This is a cross-border military strike in a major Lebanese city involving Israel, Hezbollah, and alleged weapons transfers from Syria, which could signal escalation and regional security implications."
     },
     {
       "source": "Middle East Eye",
-      "title": "'Another illegal war': US military attack on Cuba draws global condemnation",
-      "summary": "South Africa calls for urgent UN intervention as Iran condemns US aggression and Italy warns against further escalation",
-      "link": "https://www.middleeasteye.net/news/another-illegal-war-us-military-aggression-cuba-draws-global-condemnation",
-      "published_at": "2026-12-28T12:24:00Z",
-      "ai_summary": "The US military attack on Cuba has triggered widespread international condemnation, with South Africa urging urgent UN intervention, Iran denouncing the action as aggression, and Italy warning that further escalation could worsen the crisis.",
-      "importance": 92,
-      "why": "The headline indicates a major international military incident involving the US and Cuba, likely with significant geopolitical implications. The reactions from multiple countries and calls for UN intervention suggest broad diplomatic fallout and a potential escalation risk."
+      "title": "Gaza's 2026: A year of death, displacement and deepening despair",
+      "summary": "A year into the ceasefire, Israeli bombing and a crippling blockade continue to devastate Gaza, leaving Palestinians facing another year of genocide with no end in sight",
+      "link": "https://www.middleeasteye.net/news/gazas-2026-year-death-displacement-and-deepening-despair",
+      "published_at": "2026-12-30T12:53:00Z",
+      "ai_summary": "Gaza remains devastated a year into the ceasefire, with continued Israeli bombing and blockade causing death, displacement, and worsening despair.",
+      "importance": 95,
+      "why": "This is a major humanitarian and geopolitical crisis involving ongoing mass suffering, ceasefire failure, and allegations of genocide, making it highly significant."
     },
     {
       "source": "Al Jazeera",
-      "title": "Israel joining UNICEF board despite killing over 20,000 children",
-      "summary": "The Israeli military remains on the UN blacklist for grave violations against children.",
-      "link": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children",
-      "published_at": "2026-12-29T00:00:00Z",
-      "ai_summary": "Israel is reported to be joining the UNICEF board despite allegations linked to the killing of over 20,000 children, while the Israeli military remains on a UN blacklist for grave violations against children.",
-      "importance": 93,
-      "why": "This is highly important because it concerns alleged large-scale civilian harm, UN accountability mechanisms, and the credibility of a major international child-protection institution."
+      "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+      "summary": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day",
+      "published_at": "2026-12-30T00:00:00Z",
+      "ai_summary": "Heavy rain is worsening the humanitarian crisis in Gaza, flooding 16 displacement sites and affecting more than 3,100 people while aid crews face shortages of pumps and fuel.",
+      "importance": 88,
+      "why": "This is highly important because it describes an immediate humanitarian emergency affecting thousands of displaced people, with limited response capacity due to resource shortages."
     },
     {
       "source": "Haaretz",
-      "title": "The 'Death to Arabs' Generation Looks Beyond Netanyahu",
-      "summary": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-27/ty-article/.highlight/the-death-to-arabs-generation-looks-beyond-netanyahu/000001a2-b8bc-dcd0-adbf-bcbdcfbc0000",
-      "link": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-27/ty-article/.highlight/the-death-to-arabs-generation-looks-beyond-netanyahu/000001a2-b8bc-dcd0-adbf-bcbdcfbc0000",
-      "published_at": "2026-12-27T00:00:00Z",
-      "ai_summary": "Haaretz analyzes how a younger, more radical Israeli generation\u2014shaped by anti-Arab slogans and hardline nationalism\u2014is becoming less tied to Benjamin Netanyahu personally and more focused on the broader far-right agenda and its future beyond him.",
-      "importance": 78,
-      "why": "The piece is politically significant because it suggests a long-term shift in Israeli politics: Netanyahu may no longer be the central figure driving the right, while a new generation with more extreme views could shape policy and society after him. It matters for understanding Israel\u2019s internal dynamics, the trajectory of the Israeli-Palestinian conflict, and the durability of far-right sentiment."
-    },
-    {
-      "source": "Al Monitor",
-      "title": "Democratic lawmakers say Israel should release Palestinian US citizen Hatem Mohtaseb",
-      "summary": "By Kanishka SinghDec 29 (Reuters) - US Senator Chris Van Hollen and RepresentativeRo Khanna, both Democrats, have demanded the release of a Palestinian US citizen whose wife said Israel detained him on Sunday while he was returning to the...",
-      "link": "https://www.al-monitor.com/originals/2026/12/democratic-lawmakers-say-israel-should-release-palestinian-us-citizen-hatem",
-      "published_at": "2026-12-30T00:46:31Z",
-      "ai_summary": "Democratic lawmakers Chris Van Hollen and Ro Khanna demanded the release of Palestinian U.S. citizen Hatem Mohtaseb, who his wife said was detained by Israel while returning to the area.",
-      "importance": 75,
-      "why": "The story involves a detained U.S. citizen, direct appeals from prominent lawmakers, and U.S.-Israel/Palestinian issues that can draw significant political and diplomatic attention."
-    },
-    {
-      "source": "Middle East Eye",
-      "title": "After Gaza exposes manpower limits, Israel plans army of robots to replace soldiers in combat",
-      "summary": "The military plans to acquire one million drones, 10,000 ground robots and 1,000 autonomous naval vessels by the end of 2028",
-      "link": "https://www.middleeasteye.net/news/israel-draws-lessons-gaza-genocide-build-army-branch-autonomous-robots",
-      "published_at": "2026-12-29T13:20:00Z",
-      "ai_summary": "Israel plans to massively expand its use of military robotics, aiming to buy one million drones, 10,000 ground robots, and 1,000 autonomous naval vessels by the end of 2028, after the Gaza war highlighted manpower limits.",
-      "importance": 86,
-      "why": "This is a major military modernization plan with significant strategic implications. The scale is unusually large and signals a shift toward autonomous warfare, affecting defense capabilities, future combat doctrine, and potentially international security dynamics."
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Gaza tents flood as officials warn storm poses \u2018extreme danger\u2019",
-      "summary": "Gaza\u2019s Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
-      "link": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
-      "published_at": "2026-12-29T00:00:00Z",
-      "ai_summary": "Gaza\u2019s Winter Emergency Committee warns that storm-driven rain is flooding tents and putting 230,000 families at risk.",
-      "importance": 85,
-      "why": "The report describes an immediate humanitarian threat affecting a very large number of displaced families, with flooding and severe weather posing extreme danger."
-    },
-    {
-      "source": "Haaretz",
-      "title": "The Key to Dismantling Hezbollah Lies in Beirut, Not in More Israeli Assassinations",
-      "summary": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-28/ty-article/.premium/the-key-to-dismantling-hezbollah-lies-in-beirut-not-more-israeli-assassinations/000001a2-b953-da8c-a9e3-fbff66070000",
-      "link": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-28/ty-article/.premium/the-key-to-dismantling-hezbollah-lies-in-beirut-not-more-israeli-assassinations/000001a2-b953-da8c-a9e3-fbff66070000",
+      "title": "Gaza's Death Toll Passes 75,000 Since October 7, 2023, Health Ministry Says",
+      "summary": "https://www.haaretz.com/gaza/2026-12-28/ty-article/.premium/gaza-death-toll-reaches-75-000-since-october-7-health-ministry-says/000001a2-bd8d-df37-aff6-bfbfad5f0000",
+      "link": "https://www.haaretz.com/gaza/2026-12-28/ty-article/.premium/gaza-death-toll-reaches-75-000-since-october-7-health-ministry-says/000001a2-bd8d-df37-aff6-bfbfad5f0000",
       "published_at": "2026-12-28T00:00:00Z",
-      "ai_summary": "The article argues that weakening Hezbollah depends more on political action in Beirut than on additional Israeli targeted killings, implying that Lebanon\u2019s internal state and political dynamics are the decisive front.",
-      "importance": 78,
-      "why": "It addresses a major regional security and Lebanon politics issue, offering a strategic argument that could shape policy debates about Hezbollah, Israel, and Lebanese state institutions."
+      "ai_summary": "Gaza\u2019s Health Ministry says the death toll in the territory has passed 75,000 since October 7, 2023, according to a Haaretz report.",
+      "importance": 92,
+      "why": "This is a major conflict-related casualty milestone in a long-running war, with significant humanitarian, political, and international news relevance."
     },
     {
       "source": "Al Monitor",
-      "title": "Iraq's Kataib Hezbollah reaffirms backing for arms control pact",
-      "summary": "By Enas Alashray and Hatem MaherCAIRO, Dec 30 (Reuters) - Iraq's Iran-aligned Kataib Hezbollah said on Wednesday it remained committed to a September agreement with the government on regulating weapons held by armed factions, signalling a...",
-      "link": "https://www.al-monitor.com/originals/2026/12/iraqs-kataib-hezbollah-reaffirms-backing-arms-control-pact",
-      "published_at": "2026-12-30T00:46:31Z",
-      "ai_summary": "Kataib Hezbollah said it still supports a September agreement with Iraq\u2019s government to regulate weapons held by armed factions, indicating continued commitment to the arms-control pact.",
-      "importance": 65,
-      "why": "The item concerns a major Iran-aligned armed group in Iraq reaffirming compliance with a government weapons-regulation deal, which has implications for internal security, state authority, and regional stability. It is significant but not a major breaking geopolitical shift on its own."
+      "title": "US says Iran's IRGC members stranded in Thailand after flights grounded",
+      "summary": "Thailand is facing increased pressure over flights to and from Iran, and Iranian airlines are being impacted.",
+      "link": "https://www.al-monitor.com/originals/2026/12/us-says-irans-irgc-members-stranded-thailand-after-flights-grounded",
+      "published_at": "2026-12-30T17:26:44Z",
+      "ai_summary": "Thailand is under increased pressure regarding flights to and from Iran, affecting Iranian airlines and leaving some IRGC members stranded in Thailand after flights were grounded.",
+      "importance": 75,
+      "why": "The situation involves Iran\u2019s Islamic Revolutionary Guard Corps, international flight disruptions, and diplomatic pressure on Thailand, making it geopolitically significant and potentially impactful on travel and relations."
     },
     {
       "source": "Middle East Eye",
@@ -98,81 +58,81 @@
       "summary": "As the former US president insisted he had tried to restrain Israel, a transcript emerged of him telling Netanyahu: 'I still love you, pal'",
       "link": "https://www.middleeasteye.net/opinion/joe-bidens-memoir-cannot-write-him-out-gaza-genocide",
       "published_at": "2026-12-28T14:53:00Z",
-      "ai_summary": "An article argues that Joe Biden\u2019s memoir and public claims that he tried to restrain Israel are undermined by a transcript in which he warmly tells Netanyahu, \u201cI still love you, pal,\u201d suggesting complicity rather than restraint regarding Gaza.",
-      "importance": 85,
-      "why": "It concerns a major former U.S. president, the Israel-Gaza war, and potential documentary evidence that could reshape public understanding of U.S. policy and Biden\u2019s legacy."
+      "ai_summary": "The article argues that Joe Biden\u2019s memoir and public defenses cannot erase his administration\u2019s role in enabling Israel\u2019s assault on Gaza, citing a transcript in which he told Netanyahu, \u201cI still love you, pal,\u201d despite claiming he tried to restrain Israel.",
+      "importance": 90,
+      "why": "It addresses a major geopolitical conflict, US presidential accountability, and the contradiction between Biden\u2019s retrospective claims and documented private support for Netanyahu."
     },
     {
       "source": "Al Jazeera",
-      "title": "Yemen\u2019s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-      "summary": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+      "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+      "summary": "Prosecutors say they discovered video material produced by the man intended to promote al-Qaeda.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking",
       "published_at": "2026-12-30T00:00:00Z",
-      "ai_summary": "The Houthis claimed attacks on Saudi energy sites and warned Red Sea ports, while the Saudi-led coalition said it struck Houthi ballistic missile and drone workshops inside Yemen.",
-      "importance": 79,
-      "why": "The item concerns an active regional conflict involving cross-border attacks on energy infrastructure and maritime routes, which can affect security and oil/shipping markets."
+      "ai_summary": "UAE prosecutors have ordered the trial of a flydubai co-pilot on attempted murder and hijacking charges, saying they found video material he produced that was intended to promote al-Qaeda.",
+      "importance": 87,
+      "why": "This is a serious national and aviation security case involving alleged attempted hijacking, attempted murder, and possible extremist links, which makes it highly consequential and newsworthy."
+    },
+    {
+      "source": "Haaretz",
+      "title": "Israel Acknowledges to Court That Settler Violence in West Bank Constitutes Terrorism",
+      "summary": "https://www.haaretz.com/west-bank/2026-12-28/ty-article/.premium/israel-admits-to-court-that-settler-violence-in-west-bank-constitutes-terrorism/000001a2-be20-d7cf-afb3-fff143b90000",
+      "link": "https://www.haaretz.com/west-bank/2026-12-28/ty-article/.premium/israel-admits-to-court-that-settler-violence-in-west-bank-constitutes-terrorism/000001a2-be20-d7cf-afb3-fff143b90000",
+      "published_at": "2026-12-28T00:00:00Z",
+      "ai_summary": "Israel reportedly told a court that violence by West Bank settlers can constitute terrorism, a notable legal acknowledgment in the context of ongoing settler attacks and accountability debates.",
+      "importance": 83,
+      "why": "This is significant because it signals an official legal stance that could affect prosecutions, policy, and treatment of settler violence. It also touches a major and sensitive conflict issue with potential implications for Israeli-Palestinian relations and domestic legal precedent."
+    },
+    {
+      "source": "Al Monitor",
+      "title": "Middle East banks restrict mobile app access abroad: What to know",
+      "summary": "New cybersecurity measures in Egypt, Jordan and Saudi Arabia require customers accessing banking apps from abroad to use local SIM cards.",
+      "link": "https://www.al-monitor.com/originals/2026/12/middle-east-banks-restrict-mobile-app-access-abroad-what-know",
+      "published_at": "2026-12-30T16:54:08Z",
+      "ai_summary": "Banks in Egypt, Jordan, and Saudi Arabia now require local SIM cards for customers using mobile banking apps from abroad.",
+      "importance": 75,
+      "why": "This affects cross-border access to essential banking services for travelers, expatriates, and businesses, and it signals a notable tightening of cybersecurity controls in the region."
+    },
+    {
+      "source": "Middle East Eye",
+      "title": "'Nothing has changed': Israeli violations of Al-Aqsa continue under new government",
+      "summary": "Palestinians fear violations imposed under the previous government will become entrenched, cementing Al-Aqsa's grim new reality with the tacit blessing of Arab states and the international community",
+      "link": "https://www.middleeasteye.net/news/israel-aqsa-violations-continue-new-eisenkot-government",
+      "published_at": "2026-12-30T11:09:00Z",
+      "ai_summary": "The article says Palestinians fear that ongoing Israeli violations at Al-Aqsa will become permanently entrenched under the new government, with regional and international actors tacitly accepting the status quo.",
+      "importance": 88,
+      "why": "It concerns the highly sensitive Al-Aqsa/Temple Mount issue, Israeli-Palestinian tensions, and the possibility of policy entrenchment with broader regional and international implications."
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Why is Israel joining UNICEF\u2019s board despite killing 21,000 children?",
+      "summary": "Israel joins executive board of UN children\u2019s division, sparking outrage over grave violations against children in Gaza.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children",
+      "published_at": "2026-12-30T00:00:00Z",
+      "ai_summary": "Israel is joining UNICEF\u2019s executive board, which has sparked outrage because critics say it is responsible for grave violations against children in Gaza, including the killing of 21,000 children.",
+      "importance": 86,
+      "why": "This is a politically and morally charged international relations story involving the UN, Israel, and alleged large-scale harm to children, so it has high significance and likely broad public interest."
     }
   ],
   "regional_analysis": [
     {
       "source": "Haaretz",
-      "title": "No Coincidence: Why Israel's Central Bank Chief Is Leaving Now",
-      "summary": "https://www.haaretz.com/israel-news/2026-12-28/ty-article/.premium/no-coincidence-why-israels-central-bank-chief-is-leaving-now/000001a2-bbbd-de37-a5b6-bfbf10d90000",
-      "link": "https://www.haaretz.com/israel-news/2026-12-28/ty-article/.premium/no-coincidence-why-israels-central-bank-chief-is-leaving-now/000001a2-bbbd-de37-a5b6-bfbf10d90000",
-      "published_at": "2026-12-28T00:00:00Z",
-      "ai_summary": "The article argues that Israel\u2019s central bank chief is stepping down at a politically significant moment, and that the timing is likely not accidental. It connects the resignation to broader economic and political pressures facing the government and the Bank of Israel.",
-      "importance": 78,
-      "why": "A central bank chief\u2019s departure can affect monetary policy, market confidence, and Israel\u2019s economic stability, especially if the timing signals tension between the government and the bank. The piece is important for understanding both economic leadership and the broader political climate in Israel."
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Iran sees \u2018misunderstandings\u2019 with Baghdad on militia control",
-      "summary": "Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.",
-      "link": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control",
-      "published_at": "2026-12-29T00:00:00Z",
-      "ai_summary": "Iran says there are \"misunderstandings\" with Baghdad amid rising tensions over Iraq's efforts to disarm Iran-backed militias, including Kataib Hezbollah.",
-      "importance": 73,
-      "why": "This concerns Iran-Iraq relations, militia control, and efforts to curb Iran-backed armed groups, which have major implications for regional security and stability."
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Lebanon\u2019s second airport brings optimism over potential economic boost",
-      "summary": "Locals have high hopes that opening of Rene Moawad International Airport will help underserved region.",
-      "link": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost",
-      "published_at": "2026-12-29T00:00:00Z",
-      "ai_summary": "Opening of Rene Moawad International Airport in Lebanon\u2019s underserved region is generating optimism for local economic growth and improved access.",
-      "importance": 73,
-      "why": "The story points to a new airport that could have meaningful regional economic impact, improve connectivity, and support development in an underserved area."
+      "title": "The 'Death to Arabs' Generation Looks Beyond Netanyahu",
+      "summary": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-27/ty-article/.highlight/the-death-to-arabs-generation-looks-beyond-netanyahu/000001a2-b8bc-dcd0-adbf-bcbdcfbc0000",
+      "link": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-27/ty-article/.highlight/the-death-to-arabs-generation-looks-beyond-netanyahu/000001a2-b8bc-dcd0-adbf-bcbdcfbc0000",
+      "published_at": "2026-12-27T00:00:00Z",
+      "ai_summary": "The article examines how a younger, more radical Israeli generation associated with anti-Arab slogans is moving its political focus beyond Netanyahu, suggesting a shift in the far-right\u2019s priorities and leadership dynamics.",
+      "importance": 74,
+      "why": "It highlights a significant political and social trend in Israel: the evolution of a militant nationalist generation and its implications for future politics, public discourse, and regional tensions."
     },
     {
       "source": "Haaretz",
-      "title": "What Does It Take to Screen 'NAZA' in Israel?",
-      "summary": "https://www.haaretz.com/israel-news/israel-politics/2026-12-25/ty-article-magazine/.premium/what-does-it-take-to-screen-naza-in-israel/000001a2-aca8-dcd0-adbf-bcbd2f440000",
-      "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-25/ty-article-magazine/.premium/what-does-it-take-to-screen-naza-in-israel/000001a2-aca8-dcd0-adbf-bcbd2f440000",
-      "published_at": "2026-12-25T00:00:00Z",
-      "ai_summary": "The article examines the political, legal, and cultural obstacles to screening the film \"NAZA\" in Israel, focusing on censorship, government pressure, and the broader debate over artistic freedom and limits on politically sensitive content.",
+      "title": "The Threat to Eisenkot's Coalition Isn't Coming From the Streets",
+      "summary": "https://www.haaretz.com/israel-news/israel-politics/2026-12-30/ty-article/.premium/anti-arab-riots-wont-break-up-eisenkots-coalition-the-shin-bet-chief-might/000001a2-c39c-da91-afeb-eb9f14280000",
+      "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-30/ty-article/.premium/anti-arab-riots-wont-break-up-eisenkots-coalition-the-shin-bet-chief-might/000001a2-c39c-da91-afeb-eb9f14280000",
+      "published_at": "2026-12-30T00:00:00Z",
+      "ai_summary": "The piece argues that anti-Arab riots are unlikely to fracture Eisenkot\u2019s coalition, but tensions involving the Shin Bet chief could pose a more serious political threat.",
       "importance": 72,
-      "why": "It appears to cover a high-profile culture-and-politics issue in Israel: whether a controversial film can be shown publicly. That makes it relevant for understanding media freedom, censorship, and the intersection of art and state pressure, though it is likely more specialized than broadly world-changing."
-    },
-    {
-      "source": "Al Monitor",
-      "title": "Senate Democrats unveil Foreign Relations, other committees\u2019 lineup: What to know",
-      "summary": "One of the Senate\u2019s staunchest pro-Israel Democrats, Pennsylvania\u2019s John Fetterman, was appointed to the influential committee.",
-      "link": "https://www.al-monitor.com/originals/2026/12/senate-democrats-unveil-foreign-relations-other-committees-lineup-what-know",
-      "published_at": "2026-12-29T23:02:52Z",
-      "ai_summary": "Senate Democrats released their committee assignments, including John Fetterman joining the Foreign Relations Committee.",
-      "importance": 61,
-      "why": "Committee assignments shape Senate oversight and policy influence. Fetterman\u2019s placement on Foreign Relations is notable because of his prominence and pro-Israel stance, but the item is brief and mainly procedural rather than a major policy development."
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Israeli former PM Bennett submits bill to designate Qatar as \u2018enemy state\u2019",
-      "summary": "Naftali Bennet claims Qatar is running a worldwide propaganda campaign against Israel, but offers no evidence.",
-      "link": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state",
-      "published_at": "2026-12-29T00:00:00Z",
-      "ai_summary": "Israeli former Prime Minister Naftali Bennett submitted a bill to designate Qatar as an enemy state, alleging Qatar is conducting a worldwide propaganda campaign against Israel, though no evidence was provided in the text.",
-      "importance": 55,
-      "why": "It involves a significant political and diplomatic move by a former Israeli prime minister targeting Qatar, which could affect regional relations and media discourse."
+      "why": "It appears to analyze a significant political-security dynamic in Israel, focusing on coalition stability and the potential impact of internal state security tensions rather than street unrest."
     }
   ],
   "deep_analysis": [
@@ -182,29 +142,19 @@
       "summary": "On October 18, 2026, Iran's Football League Organization announced that men would no longer be permitted to attend women's football matches. The prohibition extended beyond spectators to journalists, photographers, camera operators, and...",
       "link": "https://www.jadaliyya.com/Details/49235/Who-Gets-to-Watch-Women-Play-The-Contradictory-Politics-of-Women%E2%80%99s-Football-in-Iran",
       "published_at": null,
-      "ai_summary": "Iran\u2019s Football League Organization announced that men can no longer attend women\u2019s football matches, extending the ban to media and production staff, highlighting the contradictory politics surrounding women\u2019s football in Iran.",
-      "importance": 84,
-      "why": "This is a notable sports policy and gender-rights development in Iran with implications for access, media coverage, and public participation in women\u2019s football."
-    },
-    {
-      "source": "Middle East Eye",
-      "title": "Israel\u2019s 'government of change' is a grand illusion. Its job is to rebrand genocide",
-      "summary": "The idea that Eisenkot is ushering in any kind of meaningful change - or that the Israeli Jewish public has seen the error of its genocidal ways - is utterly delusional",
-      "link": "https://www.middleeasteye.net/opinion/israel-government-change-grand-illusion-rebrand-genocide",
-      "published_at": "2026-12-16T15:58:00Z",
-      "ai_summary": "The text argues that Israel\u2019s so-called \u201cgovernment of change\u201d is merely cosmetic and that figures like Eisenkot are not bringing meaningful reform. It claims the Israeli public has not abandoned genocidal policies and that the government is rebranding, rather than stopping, genocide.",
-      "importance": 81,
-      "why": "This is a strongly worded political opinion piece about Israel\u2019s government and the framing of its actions. It is important because it addresses a major conflict and public narrative, but it is presented as commentary rather than a factual news report."
+      "ai_summary": "An article about the contradictory politics of women\u2019s football in Iran, centered on a 2026 ban barring men from attending women\u2019s matches and extending restrictions to media workers.",
+      "importance": 80,
+      "why": "The topic is socially and politically significant because it highlights gender segregation, state control over women\u2019s sport, and media access in Iran. It is also timely and likely relevant to human rights, sports policy, and gender equity discussions."
     },
     {
       "source": "Jadaliyya",
-      "title": "In Defense of Academic Freedom: The Circus of Academic Complicity with Nimer Sultany, Part 4 (3 December)",
+      "title": "In Defense of Academic Freedom: The Circus of Academic Complicity, Part 5 with Michelle Hartman (22 December)",
       "summary": "Organized by\u00a0DC, Maryland, & Virginia Faculty for Academic Freedom and Gaza in Conrtext Collaborative Project; Cosponsored by MESA Task Force on Civil and Human Rights,\u00a0MESA's Committee on Academic Freedom,\u00a0Faculty for Justice in Palestine...",
-      "link": "https://www.jadaliyya.com/Details/49232/In-Defense-of-Academic-Freedom-The-Circus-of-Academic-Complicity-with-Nimer-Sultany,-Part-4-3-December",
+      "link": "https://www.jadaliyya.com/Details/49270/In-Defense-of-Academic-Freedom-The-Circus-of-Academic-Complicity,-Part-5-with-Michelle-Hartman-22-December",
       "published_at": null,
-      "ai_summary": "An event titled \"In Defense of Academic Freedom\" featuring Nimer Sultany, organized by regional faculty groups and cosponsored by academic freedom and justice organizations.",
-      "importance": 68,
-      "why": "It appears to announce a panel or talk involving academic freedom, Gaza, and faculty advocacy groups, which is relevant to academic/political discourse and institutional organizing."
+      "ai_summary": "Announcement for an academic freedom-related event featuring Michelle Hartman, organized and cosponsored by faculty and MESA groups focused on Gaza, civil rights, and academic freedom.",
+      "importance": 58,
+      "why": "It appears to be a promotional notice for a specific academic event and may be relevant to people tracking academic freedom, Palestine-related advocacy, or MESA activities, but it is not broadly important beyond that niche audience."
     },
     {
       "source": "Jadaliyya",
@@ -213,8 +163,8 @@
       "link": "https://www.jadaliyya.com/Details/46950/Israel%E2%80%99s-Zombie-Economy-A-Five-Part-Interview-Series",
       "published_at": null,
       "ai_summary": "Jadaliyya announces a five-part interview series, \u201cIsrael\u2019s Zombie Economy,\u201d featuring Shir Hever in conversation with Bassam Haddad about Israel\u2019s political economy.",
-      "importance": 48,
-      "why": "The item is mainly an announcement of a media/interview series rather than a major breaking event, but it is relevant because it addresses Israel\u2019s political economy and introduces a multi-part expert discussion."
+      "importance": 43,
+      "why": "It is a media announcement introducing an interview series on a significant political-economic topic, but the text provided is brief and primarily promotional rather than substantive news."
     },
     {
       "source": "Carnegie ME",
@@ -223,9 +173,9 @@
       "link": "https://carnegieendowment.org/middle-east/diwan/2026/12/when-connectivity-isnt-prosperity",
       "date": "Dec 18, 2026",
       "published_at": null,
-      "ai_summary": "Cross-border trade is increasing in Jordan\u2019s borderlands with Syria, but local communities are not seeing the economic benefits.",
-      "importance": 73,
-      "why": "The title and text point to an important development issue: infrastructure or trade connectivity is not translating into local prosperity. This has implications for border policy, regional trade, and poverty reduction in a sensitive border area affected by Syria-related dynamics."
+      "ai_summary": "Cross-border trade is increasing in Jordan\u2019s borderlands with Syria, but local communities are not seeing the benefits.",
+      "importance": 69,
+      "why": "The piece highlights a regional economic pattern where infrastructure and trade flows do not automatically translate into local prosperity, which is relevant for border policy, development, and trade analysis."
     },
     {
       "source": "Carnegie ME",
@@ -234,19 +184,19 @@
       "link": "https://carnegieendowment.org/middle-east/diwan/2026/12/tehrans-multifront-strategy-to-impose-its-regional-standing",
       "date": "Dec 8, 2026",
       "published_at": null,
-      "ai_summary": "An interview with Mohammad Ayatollahi Tabaar examines Iran\u2019s regional strategy and how Tehran seeks to assert its standing amid conflict with the United States and Israel.",
-      "importance": 69,
-      "why": "The piece is relevant for understanding Iranian strategic thinking and Middle East regional dynamics, but the provided text is brief and appears to be an interview overview rather than a major breaking development."
+      "ai_summary": "The interview discusses Iranian strategy in the ongoing conflict with the United States and Israel, focusing on how Tehran is trying to assert and protect its regional influence across multiple fronts.",
+      "importance": 63,
+      "why": "The piece is relevant for understanding Iran\u2019s regional strategy and broader Middle East security dynamics, but the provided text is brief and mostly descriptive rather than offering detailed new facts or immediate developments."
     },
     {
       "source": "Responsible Statecraft",
-      "title": "10 ways new Congress can claw back US empire, starting with bases",
-      "summary": "When Democrats take control of Congress in January, their ability to affect foreign policy will face a major test, particularly in priority areas of ending the Iran war, preventing President Donald Trump from starting new wars in Cuba and...",
-      "link": "https://responsiblestatecraft.org/shrinking-us-bases-abroad/",
-      "published_at": "2026-12-24T05:05:02Z",
-      "ai_summary": "The article argues that a new Democratic-controlled Congress could begin rolling back U.S. imperial power by restricting military interventions and closing overseas bases, starting with efforts to end the Iran war and prevent new conflicts in places like Cuba and Venezuela.",
-      "importance": 80,
-      "why": "It addresses major U.S. foreign policy and military posture, including war powers and the global base network, which have broad geopolitical consequences and directly affect congressional oversight of executive war-making."
+      "title": "Trump will fail in Cuba for the same reason he failed in Iran",
+      "summary": "President Donald Trump launched airstrikes on Cuba Monday and hinted that a regime change campaign may be in the offing. \u201cWe may go all the way,\u201d Trump said, adding that Cuba \u201cwill be free.\u201dBut an intervention in Cuba is doomed to fail for...",
+      "link": "https://responsiblestatecraft.org/cuba-attack-trump/",
+      "published_at": "2026-12-29T05:05:03Z",
+      "ai_summary": "The article argues that Trump\u2019s military intervention in Cuba is likely to fail, drawing a parallel to his failed Iran strategy and suggesting regime-change efforts will not succeed.",
+      "importance": 76,
+      "why": "It discusses a major U.S. foreign policy and military intervention scenario involving Cuba, regime change, and Trump\u2019s broader approach to international conflicts, making it highly relevant for geopolitical analysis."
     },
     {
       "source": "Drop Site News",
@@ -254,9 +204,9 @@
       "summary": "Over the past week alone, more than 40 Palestinians have been killed in Israeli attacks as a continued blockade leaves families exposed to the winter cold.",
       "link": "https://www.dropsitenews.com/p/gaza-christmas-church-israel-strikes-displacement",
       "published_at": "2026-12-25T22:12:39Z",
-      "ai_summary": "Israel bombed homes near Gaza\u2019s Holy Family Church on Christmas Eve, and over the past week more than 40 Palestinians were killed in Israeli attacks amid a blockade that has left families exposed to winter cold.",
-      "importance": 90,
-      "why": "The item reports ongoing lethal conflict, civilian harm, and a politically and symbolically significant incident on Christmas Eve near a church, making it highly newsworthy and impactful."
+      "ai_summary": "Israeli attacks near Gaza\u2019s Holy Family Church on Christmas Eve killed more than 40 Palestinians over the past week amid a continuing blockade and harsh winter conditions.",
+      "importance": 85,
+      "why": "The item reports ongoing lethal violence affecting civilians during a religious holiday, along with worsening humanitarian conditions caused by the blockade. It is significant because it highlights both the immediate death toll and the broader crisis in Gaza."
     },
     {
       "source": "Drop Site News",
@@ -264,9 +214,9 @@
       "summary": "Israel&#8217;s targeting of police in Gaza is imposing &#8220;a social and security reality that makes continued life in the Gaza Strip impossible,&#8221; the Palestinian Center for Human Rights said.",
       "link": "https://www.dropsitenews.com/p/gaza-police-interior-ministry-israel-killings-security-hamas",
       "published_at": "2026-12-16T19:30:59Z",
-      "ai_summary": "Israel is increasing targeted killings of Palestinian police in Gaza, which the Palestinian Center for Human Rights says is creating conditions that make life in Gaza impossible.",
-      "importance": 78,
-      "why": "The report highlights an escalation in violence with significant humanitarian and security implications for Gaza's civilian population and governance structures."
+      "ai_summary": "Israel is increasing targeted killings of Palestinian police in Gaza, which the Palestinian Center for Human Rights says is creating conditions that make normal life in the enclave impossible.",
+      "importance": 82,
+      "why": "The item concerns an escalation in violence in Gaza with broader implications for civilian safety, public order, and the conflict\u2019s trajectory. It is important because it indicates a worsening humanitarian and security situation and may affect future developments in the Israel-Palestine conflict."
     }
   ]
 }
